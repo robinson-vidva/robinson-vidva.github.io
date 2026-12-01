@@ -1175,3 +1175,8 @@ small, .small, .form-text, .cert-year, .job-meta, .project-links, .project-tags,
 .article-page main p.lead { font-size: var(--fs-read); }
 .article-page main .alert, .article-page main p.mt-3 a { font-size: var(--fs-small) !important; }
 .focus-chip:not(:last-child)::after { content: '\00a0\00b7\00a0'; }
+body { font-size: var(--fs-body); }
+@media (max-width: 768px) { body { font-size: var(--fs-body); } }
+figcaption em, figcaption strong { font-size: inherit !important; }
+.article-page article figcaption, .article-page main figcaption { font-size: var(--fs-small) !important; }
+.article-page article figcaption.text-muted.mt-2, .article-page article .text-muted.mt-2 { font-size: var(--fs-small) !important; }
