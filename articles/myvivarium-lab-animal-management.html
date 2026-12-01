@@ -311,31 +311,31 @@
     <div class="col-lg-8 mx-auto">
 
       <section class="mb-5">
-        <p class="lead">Many labs still run their animal colonies on paper cage cards and spreadsheets. Commercial colony software exists, but it is expensive for a single lab, and the open-source options I looked at were hard to install and harder to use. MyVivarium is my attempt at something a small lab can afford and actually keep running.</p>
+        <p class="lead">Many labs still run their animal colonies on paper cage cards and spreadsheets. Commercial colony software exists, but it is expensive for a single lab. The open-source options we tried were hard to install and harder to use. MyVivarium aims to be something a small lab can afford and actually keep running.</p>
 
-        <p>It started in 2021 as a tool for one laboratory, the Sathyanesan lab at the University of Dayton, where it is still in use. I designed and built it, and led the paper describing it, written with colleagues from several labs and published in the <em>Computational and Structural Biotechnology Journal</em> in 2025. It now runs in three laboratories that together manage more than 200 animals.</p>
+        <p>It started in 2021 as a tool for one laboratory: the Sathyanesan lab at the University of Dayton. That lab still uses it. The paper describing it was written with colleagues from several labs. The <em>Computational and Structural Biotechnology Journal</em> published it in 2025. It now runs in three laboratories that together manage more than 200 animals.</p>
       </section>
 
       <section class="mb-5">
         <h2>What it does at the rack</h2>
-        <p>Every cage gets a printed card with a QR code. Scanning it with a phone opens that cage's record, so a change made during a cage check is entered once, at the rack, instead of being copied from paper later. That single change removes most transcription errors.</p>
+        <p>Every cage gets a printed card with a QR code. Scanning it with a phone opens that cage's record. So a change made during a cage check is entered once, at the rack, instead of being copied from paper later. That single change removes most transcription errors.</p>
 
-        <p>Behind the cards is a central database of animals, breeding cages, and holding cages. It sends task reminders, tracks strains with their Research Resource Identifiers (RRIDs), and limits who can see or edit what through user roles.</p>
+        <p>Behind the cards is a central database of animals, breeding cages, and holding cages. It sends task reminders and tracks strains with their Research Resource Identifiers (RRIDs). User roles limit who can see or edit what.</p>
       </section>
 
       <section class="mb-5">
         <h2>Sensors in the room</h2>
-        <p>Low-cost sensors in the housing room record temperature, humidity, light, and activity continuously and send them to the same system. When breeding drops or animals behave oddly, the room's conditions for the preceding days are already on record next to the cage data.</p>
+        <p>Low-cost sensors in the housing room record temperature, humidity, light, and activity continuously and send them to the same system. When breeding drops or animals behave oddly, the record already holds the room's conditions for the preceding days. They sit next to the cage data.</p>
       </section>
 
       <section class="mb-5">
         <h2>Running it</h2>
-        <p>MyVivarium is a PHP and MySQL web application with a JavaScript front end. It runs on ordinary cloud hosting for about $6 a month, and a standard installation takes a few hours with the scripts and guides in the repository. Each facility runs its own copy, so its data never sits on anyone else's server. Connections are encrypted, passwords are stored hashed, and access is role-based. The code is released under the LGPL, and bugs and feature requests go through GitHub.</p>
+        <p>MyVivarium is a PHP and MySQL web application with a JavaScript front end. It runs on ordinary cloud hosting for about $6 a month. With the scripts and guides in the repository, a standard installation takes a few hours. Each facility runs its own copy, so its data never sits on anyone else's server. It encrypts connections, stores passwords hashed, and controls access by role. The code is available under the LGPL, and bugs and feature requests go through GitHub.</p>
       </section>
 
       <section class="mb-5">
         <h2>Version 2</h2>
-        <p>The second version is packaged with Docker, so a lab can bring it up without configuring a server by hand, and it ships with a Playwright test suite that exercises the main workflows in a real browser. It is in staged deployment at the University of Dayton in 2026.</p>
+        <p>The second version comes packaged with Docker, so a lab can bring it up without configuring a server by hand. It also ships with a Playwright test suite that exercises the main workflows in a real browser. It is in staged deployment at the University of Dayton in 2026.</p>
 
         <p>You can try it on the <a href="https://demo.myvivarium.online" target="_blank" rel="noopener">live demo</a> or read the source at <a href="https://github.com/myvivarium/MyVivarium" target="_blank" rel="noopener">github.com/myvivarium</a>.</p>
       </section>
