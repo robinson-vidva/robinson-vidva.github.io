@@ -318,7 +318,7 @@
     <div class="col-lg-8 mx-auto">
 
       <section class="mb-5">
-        <p class="lead">For most of my first twelve years in computational biology, I worked on one question, asked in different diseases. Which of the drugs we already have could work on a condition they were not made for? This piece describes how we approached it at Cellworks and later at Digirobi Solutions. It also covers what the models got right and where they stopped being useful.</p>
+        <p class="lead">One question ran through most of the first twelve years of this work, asked in different diseases. Which of the drugs we already have could work on a condition they were not made for? This piece describes how we approached it at Cellworks and later at Digirobi Solutions. It also covers what the models got right and where they stopped being useful.</p>
 
         <p>Repositioning is attractive for a plain reason. An approved drug comes with years of safety, dosing, and manufacturing data. Most of the expensive unknowns are therefore already settled. What is not settled is whether it will work somewhere new. That is a prediction problem, and it is where modeling helps.</p>
 
@@ -427,38 +427,38 @@
 
       <section class="mb-5">
         <h2>Inflammation first</h2>
-        <p>My first work in this area, in 2008, was a model of how a soluble epoxide hydrolase inhibitor dampens inflammatory signaling <sup><a href="#ref-1">[1]</a></sup>. The rheumatoid arthritis program grew out of it. We used the joint model to search for approved drug pairs whose effects converged on the pathways driving the disease. Two combinations looked synergistic in the model. When tested in a mouse collagen-induced arthritis model, one of them reduced disease progression <sup><a href="#ref-2">[2]</a>, <a href="#ref-3">[3]</a></sup>. The compositions were filed as patent applications <sup><a href="#ref-4">[4]</a>, <a href="#ref-5">[5]</a></sup>.</p>
+        <p>The first work in this area, in 2008, was a model of how a soluble epoxide hydrolase inhibitor dampens inflammatory signaling <sup><a href="#ref-1">[1]</a></sup>. The rheumatoid arthritis program grew out of it. We used the joint model to search for approved drug pairs whose effects converged on the pathways driving the disease. Two combinations looked synergistic in the model. When tested in a mouse collagen-induced arthritis model, one of them reduced disease progression <sup><a href="#ref-2">[2]</a>, <a href="#ref-3">[3]</a></sup>. The compositions were filed as patent applications <sup><a href="#ref-4">[4]</a>, <a href="#ref-5">[5]</a></sup>.</p>
 
         <p>The same modeling fed into collaborations on oral mucosal inflammation. There the question was how two antimicrobial peptides, beta-defensin 3 and histatin 5, change immune cells' chemokine response to a bacterial protein <sup><a href="#ref-6">[6]</a>, <a href="#ref-7">[7]</a></sup>. Those were not repositioning studies. Still, they were good tests of whether a multi-cell model could reproduce what a laboratory measured.</p>
       </section>
 
       <section class="mb-5">
         <h2>Cancer: from a combination to a patient</h2>
-        <p>In oncology we pointed the same machinery at tumors. One early result combined three drugs from outside oncology: nelfinavir (an HIV protease inhibitor), metformin, and rosuvastatin. The combination was for cancers with PTEN or TP53 aberrations. In the model the three acted together on survival pathways those tumors depend on. I drafted the claims for that patent and took it through the examiner's objections; it was granted in 2018 <sup><a href="#ref-8">[8]</a></sup>.</p>
+        <p>In oncology we pointed the same machinery at tumors. One early result combined three drugs from outside oncology: nelfinavir (an HIV protease inhibitor), metformin, and rosuvastatin. The combination was for cancers with PTEN or TP53 aberrations. In the model the three acted together on survival pathways those tumors depend on. We drafted the claims for that patent and took it through the examiner's objections; it was granted in 2018 <sup><a href="#ref-8">[8]</a></sup>.</p>
 
         <p>We wanted to test predictions against patients rather than cell lines. For that we worked with the Beat AML project at Oregon Health &amp; Science University. For each patient, we wrote the mutations and copy-number changes into the tumor-cell network and applied the drug in the model. We then compared the predicted response with how that patient's cells responded to the same drug in the laboratory. For the BET inhibitor JQ1, the prediction agreed with the laboratory result in 93 of 100 patients <sup><a href="#ref-9">[9]</a></sup>. We ran the same comparison for venetoclax, CDK4/6 inhibitors, IDH inhibitors, and dasatinib <sup><a href="#ref-10">[10]</a>, <a href="#ref-11">[11]</a>, <a href="#ref-12">[12]</a>, <a href="#ref-13">[13]</a></sup>. The JQ1 study is walked through in detail in <a href="digital-twin-leukemia-patient.html">Digital twins in medicine, with a leukemia example</a>.</p>
 
-        <p>Two things from that work have stayed with me. A model that only reports an agreement rate is hard to trust. What convinced clinicians was opening the network and seeing why the model predicted that a patient would respond. And the misses were informative. Many came from mutations with no known functional effect, which the model had no way to represent.</p>
+        <p>Two lessons from that work still hold. A model that only reports an agreement rate is hard to trust. What convinced clinicians was opening the network and seeing why the model predicted that a patient would respond. And the misses were informative. Many came from mutations with no known functional effect, which the model had no way to represent.</p>
 
         <p>The multi-cell work continued alongside. Models of epithelial, dendritic, and T cells reproduced measured chemokine and cytokine responses for 15 of 20 readouts after one inflammatory stimulus. After another, they reproduced 16 of 20 <sup><a href="#ref-14">[14]</a></sup>.</p>
       </section>
 
       <section class="mb-5">
         <h2>Plant compounds alongside chemotherapy</h2>
-        <p>At Digirobi Solutions, the consultancy I ran from 2019 to 2022, we applied the approach to a different pool of compounds. For a nutrigenomics platform we assembled databases of cancer genomics, drugs, and plant-derived compounds. We then modeled which of those compounds act on pathways complementary to standard treatments for blood cancers. A granted US patent and its European counterpart cover the resulting combinations <sup><a href="#ref-15">[15]</a>, <a href="#ref-16">[16]</a></sup>. As the note above says, these are patent claims and model results, not treatment advice.</p>
+        <p>At Digirobi Solutions (2019 to 2022), we applied the approach to a different pool of compounds. For a nutrigenomics platform we assembled databases of cancer genomics, drugs, and plant-derived compounds. We then modeled which of those compounds act on pathways complementary to standard treatments for blood cancers. A granted US patent and its European counterpart cover the resulting combinations <sup><a href="#ref-15">[15]</a>, <a href="#ref-16">[16]</a></sup>. As the note above says, these are patent claims and model results, not treatment advice.</p>
       </section>
 
       <section class="mb-5">
-        <h2>What I would tell someone starting now</h2>
+        <h2>Advice for someone starting now</h2>
         <ul>
           <li><strong>Validate before you predict.</strong> A model that has not reproduced known experiments has no business suggesting new ones.</li>
           <li><strong>Keep the mechanism readable.</strong> Partners acted on predictions they could trace through the network, not on scores.</li>
-          <li><strong>Expect the data to be the limit.</strong> Many of the wrong calls I saw came from incomplete inputs, not wrong equations.</li>
+          <li><strong>Expect the data to be the limit.</strong> Many of the wrong calls came from incomplete inputs, not wrong equations.</li>
           <li><strong>Remember what a preclinical result is.</strong> A combination that slows arthritis in mice, or matches a cell assay, is a reason to run a trial. It is not a treatment.</li>
           <li><strong>Think about patents early.</strong> A new use for an old drug can be protected, but only if the claims are written with the evidence in hand.</li>
         </ul>
 
-        <p>The tools are different today. Public resources such as Open Targets and openFDA make a first pass at repositioning possible in a browser. That is why I built drugtargets. The hard part has not changed: deciding which predictions deserve an experiment.</p>
+        <p>The tools are different today. Public resources such as Open Targets and openFDA make a first pass at repositioning possible in a browser. That is the reason for drugtargets. The hard part has not changed: deciding which predictions deserve an experiment.</p>
       </section>
 
       <section class="mb-5">
