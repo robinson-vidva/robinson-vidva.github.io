@@ -1154,3 +1154,24 @@ header .lead, header .hero-tagline { font-family: var(--serif); }
   text-transform: uppercase; font-size: var(--fs-label); letter-spacing: 0.08em;
 }
 .article-page header .mt-3 .badge { font-size: inherit; letter-spacing: inherit; }
+
+/* Fixed type scale applied to every page */
+:root { --fs-read: 1.125rem; /* 18px: article body */ }
+p, li, ul li, ol li, .lead-text, .research-item { font-size: var(--fs-body); }
+.article-page main p, .article-page main li, .article-page main .card-body p { font-size: var(--fs-read); }
+.article-page main ol.mb-0 li, .article-page main .alert, .article-page main .alert strong,
+.article-page main .text-end small, .article-page main p.text-center, .article-page main p.text-center em,
+.article-page main p.mt-3 { font-size: var(--fs-small); }
+.article-page header .mt-3 * { font-size: inherit !important; }
+small, .small, .form-text, .cert-year, .job-meta, .project-links, .project-tags, .focus-chip,
+.cv-rail-loc, .cv-rail-links a, .cv-rail-nav a, .skill-tag, .curriculum-toggle, .curriculum-toggle span,
+.article-meta .text-muted, .view-count, .filter-buttons .btn, .sort-select label, .form-select, .form-select option,
+.page-link, .btn-sm, figcaption, .consent-banner p, .consent-banner .btn { font-size: var(--fs-small) !important; }
+.cv-rail-title { font-family: var(--serif); font-size: var(--fs-title); font-weight: 600; }
+@media (max-width: 768px) {
+  p, li, ul li, ol li, .lead-text, .research-item { font-size: var(--fs-body); }
+}
+.cv-rail-stats div, .cv-rail-stats b, .cv-rail-stats span, .education-item .collapse p, .education-item .collapse p strong { font-size: var(--fs-small); }
+.article-page main p.lead { font-size: var(--fs-read); }
+.article-page main .alert, .article-page main p.mt-3 a { font-size: var(--fs-small) !important; }
+.focus-chip:not(:last-child)::after { content: '\00a0\00b7\00a0'; }
