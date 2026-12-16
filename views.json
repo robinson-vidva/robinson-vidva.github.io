@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T00:57:12Z",
-  "totalViews": 3248,
+  "lastUpdated": "2026-12-16T15:51:12Z",
+  "totalViews": 3256,
   "pages": {
     "/research.html": 351,
     "/cv.html": 320,
@@ -11,8 +11,8 @@
     "/resume.html": 82,
     "/certifications.html": 74,
     "/contact.html": 69,
+    "/articles/gene-set-over-representation-analysis.html": 66,
     "/articles/myvivarium-lab-animal-management.html": 64,
-    "/articles/gene-set-over-representation-analysis.html": 63,
     "/terms.html": 21,
     "/articles/digital-twin-leukemia-patient.html": 15,
     "/kineneo-demo/": 8,
@@ -27,7 +27,7 @@
     "/neokibe": 1,
     "/pathsim": 1,
     "/pathsim/": 1,
-    "/": 1554,
-    "/index.html": 1554
+    "/": 1559,
+    "/index.html": 1559
   }
 }
