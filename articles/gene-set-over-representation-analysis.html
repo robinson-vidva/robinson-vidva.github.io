@@ -50,7 +50,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="../fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="../style.css?v=45" rel="stylesheet">
+  <link href="../style.css?v=46" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -260,13 +260,13 @@
 </head>
 <body class="article-page">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="../index.html">
       <img src="../images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span>Menu</span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
@@ -293,7 +293,6 @@
       <span class="badge bg-light text-dark">Tools</span>
       <span class="text-white-50 ms-3">September 10, 2026</span>
       <span class="text-white-50 ms-3">4 min read</span>
-      <span class="text-white-50 ms-3 view-count" id="article-views"><span class="view-number">&mdash;</span> views</span>
     </div>
   </div>
 </header>
@@ -303,13 +302,24 @@
   <div class="row">
     <div class="col-lg-8 mx-auto">
 
+      <details class="contents"><summary>In this article</summary>
+        <nav aria-label="In this article">
+          <a href="#section-three-inputs">Three inputs</a>
+          <a href="#section-the-test-with-numbers">The test, with numbers</a>
+          <a href="#section-multiple-testing">Multiple testing</a>
+          <a href="#section-why-go-reactome-and-hallmark-disagree">Why GO, Reactome, and Hallmark disagree</a>
+          <a href="#section-mistakes-that-keep-appearing">Mistakes that keep appearing</a>
+          <a href="#section-running-it-in-the-browser">Running it in the browser</a>
+          <a href="#section-when-ora-is-the-wrong-tool">When ORA is the wrong tool</a>
+        </nav>
+      </details>
       <section class="mb-5">
         <p class="lead">Most omics experiments end with a list of genes: the ones that changed after a treatment, the ones mutated in a tumor, the hits from a screen. Over-representation analysis (ORA) turns that list into a shorter list of themes by asking one question of every known gene set: does the list contain more of the set's genes than chance would predict?</p>
         <p>That is the whole method. It is simple and widely used, but also easy to misuse. Here is what the numbers mean, where analyses go wrong, and how to run one in the browser with <a href="https://robinsonvidva.com/enrichlite/" target="_blank" rel="noopener">enrichlite</a>.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Three inputs</h2>
+        <h2 id="section-three-inputs">Three inputs</h2>
         <ul>
           <li><strong>The gene list.</strong> Usually defined by a cutoff, such as adjusted p below 0.05 and fold change above 2. A different cutoff gives a different list.</li>
           <li><strong>The gene sets.</strong> Named groups of genes: a Gene Ontology term, a Reactome pathway, an MSigDB Hallmark. Each set is tested on its own.</li>
@@ -319,24 +329,24 @@
       </section>
 
       <section class="mb-5">
-        <h2>The test, with numbers</h2>
+        <h2 id="section-the-test-with-numbers">The test, with numbers</h2>
         <p>ORA uses the hypergeometric test, the same thing as a one-sided Fisher's exact test. Picture an urn of 18,000 background genes. A set called "mitotic cell cycle" holds 200 of them, about 1.1 percent. So a random draw of 100 genes holds about 1.1 from the set. The experiment's list of 100 genes, however, contains 12 from the set. The probability of 12 or more by chance is about one in a billion (p = 1.1 &times; 10<sup>&minus;9</sup>), and the fold enrichment is 12 divided by 1.1, roughly 11.</p>
         <p>Now change only the background to 8,000, the honest number if that is what the experiment measured. The expected count then becomes 2.5, the fold enrichment about 5, and the p-value 6.5 &times; 10<sup>&minus;6</sup>: a thousand times weaker from the same data. Smaller overlaps therefore cross the significance line entirely on this choice alone.</p>
         <p>So the p-value measures surprise given the background, not biology. For this reason, read it together with the overlap and the fold enrichment: 3 of 8 genes is a high fold with a fragile p-value; 40 of 1,500 can be a tiny p-value with a fold of 1.5.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Multiple testing</h2>
+        <h2 id="section-multiple-testing">Multiple testing</h2>
         <p>One run tests thousands of sets, so at p below 0.05 dozens pass by chance. Benjamini&ndash;Hochberg FDR is the usual correction: among terms called significant at FDR 0.05, about 5 percent are expected to be false <sup><a href="#ref-2">[2]</a></sup>. Bonferroni, by contrast, divides the threshold by the number of tests and is much stricter; use it when each reported term will be defended on its own. The size of the family matters, which is why enrichlite tests one collection at a time.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Why GO, Reactome, and Hallmark disagree</h2>
+        <h2 id="section-why-go-reactome-and-hallmark-disagree">Why GO, Reactome, and Hallmark disagree</h2>
         <p>They are built differently, so the same list gives different answers. Gene Ontology <sup><a href="#ref-3">[3]</a></sup> is a hierarchy in which a parent term contains every gene of its children, so one signal is reported several times ("spindle assembly checkpoint", "mitotic cell cycle", "cell cycle"), and many of its annotations are inferred electronically rather than curated. Reactome <sup><a href="#ref-4">[4]</a></sup>, in contrast, is a curated set of human pathways with smaller, more specific sets. Hallmark <sup><a href="#ref-5">[5]</a></sup> is 50 refined sets built for readability; with 50 tests instead of thousands, its FDR correction is also far lighter. As a result, a term at FDR 0.03 in Hallmark and FDR 0.2 in GO can be the same biology under different corrections.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Mistakes that keep appearing</h2>
+        <h2 id="section-mistakes-that-keep-appearing">Mistakes that keep appearing</h2>
         <ul>
           <li><strong>A whole-genome background for a filtered experiment.</strong> The most common error and the largest.</li>
           <li><strong>No correction, or raw p-values reported as corrected.</strong> Found in 43 percent of analyses in the same survey <sup><a href="#ref-1">[1]</a></sup>.</li>
@@ -346,7 +356,7 @@
       </section>
 
       <section class="mb-5">
-        <h2>Running it in the browser</h2>
+        <h2 id="section-running-it-in-the-browser">Running it in the browser</h2>
         <p>enrichlite does this analysis and nothing else. The gene sets ship with the page, the test runs in the browser, and no gene list leaves the machine, which matters for unpublished or clinical data.</p>
         <ol>
           <li>Paste gene symbols. "Load example" inserts 19 mitotic genes for a first run.</li>
@@ -358,7 +368,7 @@
       </section>
 
       <section class="mb-5">
-        <h2>When ORA is the wrong tool</h2>
+        <h2 id="section-when-ora-is-the-wrong-tool">When ORA is the wrong tool</h2>
         <p>ORA needs a discrete list, which means a cutoff. If every gene has a ranked measurement across the whole transcriptome, a rank-based method such as GSEA uses all of it without a threshold and can find sets whose genes shift modestly but consistently <sup><a href="#ref-6">[6]</a></sup>. ORA fits when the list itself is the object: mutated genes, screen hits, a curated panel, or a differential-expression result with a defensible threshold.</p>
       </section>
 
@@ -439,11 +449,9 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
-    <p class="mb-1 site-views-footer"><span class="page-views">&mdash;</span> views on this page &middot; <span id="total-site-views">&mdash;</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="../terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script defer src="../scripts/enhance.js?v=4"></script>
 </body>
 </html>

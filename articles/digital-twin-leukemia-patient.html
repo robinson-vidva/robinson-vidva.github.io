@@ -50,7 +50,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="../fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="../style.css?v=45" rel="stylesheet">
+  <link href="../style.css?v=46" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -270,13 +270,13 @@
 </head>
 <body class="article-page">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="../index.html">
       <img src="../images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span>Menu</span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
@@ -303,7 +303,6 @@
       <span class="badge bg-light text-dark">Precision Medicine</span>
       <span class="text-white-50 ms-3">April 15, 2025</span>
       <span class="text-white-50 ms-3">4 min read</span>
-      <span class="text-white-50 ms-3 view-count" id="article-views"><span class="view-number">&mdash;</span> views</span>
     </div>
   </div>
 </header>
@@ -313,6 +312,15 @@
   <div class="row">
     <div class="col-lg-8 mx-auto">
 
+      <details class="contents"><summary>In this article</summary>
+        <nav aria-label="In this article">
+          <a href="#section-digital-twins-in-medicine">Digital twins in medicine</a>
+          <a href="#section-a-twin-of-a-leukemia-cell">A twin of a leukemia cell</a>
+          <a href="#section-reading-the-result-as-four-quadrants">Reading the result as four quadrants</a>
+          <a href="#section-what-the-twin-showed-about-the-drug">What the twin showed about the drug</a>
+          <a href="#section-where-the-twin-stops">Where the twin stops</a>
+        </nav>
+      </details>
       <section class="mb-5">
         <p class="lead">In engineering, a digital twin is a simulation of a physical object that stays in step with the object's own measurements. That lets an engineer try a change on the model before making it to the real thing. In medicine, the object is a patient, or one organ or cell type of a patient, and the change is a treatment.</p>
 
@@ -322,19 +330,19 @@
       </section>
 
       <section class="mb-5">
-        <h2>Digital twins in medicine</h2>
+        <h2 id="section-digital-twins-in-medicine">Digital twins in medicine</h2>
         <p>Several fields have working examples. In cardiology, clinicians use models of a patient's heart, built from imaging and electrical recordings, to plan ablation and device therapy <sup><a href="#ref-1">[1]</a></sup>. In type 1 diabetes, a simulator of 300 virtual patients spans the measured variability of glucose metabolism. The FDA accepted it in 2008 as a substitute for animal trials when testing closed-loop insulin controllers <sup><a href="#ref-2">[2]</a></sup>. In immunology, researchers are building models of the immune response to viral infection to test interventions per patient <sup><a href="#ref-3">[3]</a></sup>. In systems medicine, researchers treat network models of individual patients computationally with thousands of drugs to rank candidates <sup><a href="#ref-4">[4]</a></sup>. A 2024 scoping review maps the field <sup><a href="#ref-5">[5]</a></sup>.</p>
         <p>The examples share four parts. First is a mechanistic model of the biology. Second, measurements from the individual patient set its parameters. Third, the model can simulate an intervention. Fourth, a measured outcome serves as the comparison. Without the fourth part, a twin is a hypothesis, not a tool.</p>
       </section>
 
       <section class="mb-5">
-        <h2>A twin of a leukemia cell</h2>
+        <h2 id="section-a-twin-of-a-leukemia-cell">A twin of a leukemia cell</h2>
         <p>The Beat AML study of a BET inhibitor has all four parts <sup><a href="#ref-6">[6]</a></sup>. The model is a network of the signaling, metabolic, epigenetic, and transcriptional pathways of a cancer cell. Written as ordinary differential equations from published experimental data, it covers about 112 pathways, over 75,000 reactions, and 3,300 cancer-relevant genes. The patient measurements are cytogenetics and whole-exome sequencing from 100 patients in the Beat AML cohort. Each finding enters the network as its functional consequence. A variant that more than five prediction algorithms call deleterious becomes a gain of function in an oncogene or a loss in a tumor suppressor. Likewise, the model knocks down genes in deleted chromosome segments and over-expresses genes in amplified ones. Solving the altered network gives the patient's steady state. This map shows which pathways are more or less active than in a non-malignant baseline.</p>
         <p>The intervention is JQ1, entered as inhibition of its targets BRD2, BRD3, and BRD4. Its downstream effects come from the literature, chiefly reduced transcription of MYC. The model applies it across a dose range and summarizes its effect as a two-part disease inhibition score (DIS). One part is the percentage reduction in a proliferation index built from the four active CDK-cyclin complexes. The other is the reduction in a viability index of survival markers (AKT1, BCL2, MCL1, and others) relative to apoptosis markers. Finally, the measured outcome is the ex vivo sensitivity of the same patient's cells to JQ1. It is an IC50 from a three-day assay.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Reading the result as four quadrants</h2>
+        <h2 id="section-reading-the-result-as-four-quadrants">Reading the result as four quadrants</h2>
         <p>Each patient is one point on a plot of predicted DIS against measured IC50. Two thresholds divide it. On the measured axis, an IC50 below 2.7 micromolar counts as sensitive. That value is the peak plasma concentration of JQ1. It therefore separates concentrations a patient could reach from those a patient could not. On the predicted axis, a DIS of 30 percent or more counts as a predicted responder.</p>
         <figure class="my-4 text-center">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" style="max-width:100%;height:auto" role="img" aria-label="Schematic of the four-quadrant plot: predicted disease inhibition score against measured IC50, with counts of 84 predicted and observed sensitive, 5 observed sensitive but predicted resistant, 2 predicted sensitive but observed resistant, and 9 predicted and observed resistant.">
@@ -380,14 +388,14 @@
       </section>
 
       <section class="mb-5">
-        <h2>What the twin showed about the drug</h2>
+        <h2 id="section-what-the-twin-showed-about-the-drug">What the twin showed about the drug</h2>
         <p>The agreement rate validates a twin, but the mechanism is what makes it useful. Reading the network back shows why each patient landed where it did. JQ1 acts on the BET proteins that hold chromatin open at oncogene promoters, and blocking BRD4 lowers MYC transcription. The responder profiles show routes into that mechanism. One carried gains in BRD2 and BRD4 themselves and a loss of DUSP6 that leaves ERK active and MYC high. Another carried a loss of NPM1, which normally restrains BRD4. As a result, the BRD4-dependent program that JQ1 shuts off was running freely.</p>
         <p>The resistant profiles, by contrast, show routes around it. One had lost EP300, the acetylase that recruits BRD4 to chromatin, leaving less BRD4 activity for JQ1 to remove. That patient also carried an amplified AMPK subunit that promotes a survival response. Another carried a gain in FGFR4, a receptor kinase that keeps a parallel growth pathway running regardless of BET inhibition <sup><a href="#ref-6">[6]</a></sup>.</p>
         <p>The same picture held across the cohort. Mutations that deregulate the ERK pathway (NRAS in 23 patients, DUSP6 in 9, KRAS in 7, NF1 in 6) sat predominantly among responders. Every patient with del(7q) or monosomy 7, trisomy 8, or del(5q) responded in both the model and the assay. Trisomy 8 fits the mechanism directly, since MYC is on chromosome 8 <sup><a href="#ref-6">[6]</a></sup>. These are candidate inclusion criteria for a trial, and they come from reading the model rather than fitting the outcome.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Where the twin stops</h2>
+        <h2 id="section-where-the-twin-stops">Where the twin stops</h2>
         <p>A twin of this kind contains only the biology curated into it. A variant with no known functional effect therefore contributes nothing. The paper attributes its false predictions to that limit and to incomplete genomic data. In addition, the input was DNA alone, so two patients with the same mutation list receive the same twin. The outcome was also a laboratory assay, not clinical response. Later, a prospective study tested the same platform in 50 patients with AML or myelodysplastic syndrome. It predicted the response to the prescribed treatment correctly in 55 of 61 cases <sup><a href="#ref-7">[7]</a></sup>. Within those limits, the example meets the engineering definition. It has a model set from one patient's measurements and an intervention tried in it. It also has a measured outcome to check the model against.</p>
       </section>
 
@@ -470,11 +478,9 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
-    <p class="mb-1 site-views-footer"><span class="page-views">&mdash;</span> views on this page &middot; <span id="total-site-views">&mdash;</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="../terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script defer src="../scripts/enhance.js?v=4"></script>
 </body>
 </html>

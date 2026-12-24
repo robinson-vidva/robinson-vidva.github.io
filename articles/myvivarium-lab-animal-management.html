@@ -50,7 +50,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="../fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="../style.css?v=45" rel="stylesheet">
+  <link href="../style.css?v=46" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -268,13 +268,13 @@
 </head>
 <body class="article-page">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="../index.html">
       <img src="../images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span>Menu</span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
@@ -300,7 +300,6 @@
       <span class="badge bg-light text-dark">Tools</span>
       <span class="text-white-50 ms-3">January 25, 2025</span>
       <span class="text-white-50 ms-3">2 min read</span>
-      <span class="text-white-50 ms-3 view-count" id="article-views"><span class="view-number">—</span> views</span>
     </div>
   </div>
 </header>
@@ -310,6 +309,14 @@
   <div class="row">
     <div class="col-lg-8 mx-auto">
 
+      <details class="contents"><summary>In this article</summary>
+        <nav aria-label="In this article">
+          <a href="#section-what-it-does-at-the-rack">What it does at the rack</a>
+          <a href="#section-sensors-in-the-room">Sensors in the room</a>
+          <a href="#section-running-it">Running it</a>
+          <a href="#section-version-2">Version 2</a>
+        </nav>
+      </details>
       <section class="mb-5">
         <p class="lead">Many labs still run their animal colonies on paper cage cards and spreadsheets. Commercial colony software exists, but it is expensive for a single lab. The open-source options we tried were hard to install and harder to use. MyVivarium aims to be something a small lab can afford and actually keep running.</p>
 
@@ -317,24 +324,24 @@
       </section>
 
       <section class="mb-5">
-        <h2>What it does at the rack</h2>
+        <h2 id="section-what-it-does-at-the-rack">What it does at the rack</h2>
         <p>Every cage gets a printed card with a QR code. Scanning it with a phone opens that cage's record. So a change made during a cage check is entered once, at the rack, instead of being copied from paper later. That single change removes most transcription errors.</p>
 
         <p>Behind the cards is a central database of animals, breeding cages, and holding cages. It sends task reminders and tracks strains with their Research Resource Identifiers (RRIDs). User roles limit who can see or edit what.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Sensors in the room</h2>
+        <h2 id="section-sensors-in-the-room">Sensors in the room</h2>
         <p>Low-cost sensors in the housing room record temperature, humidity, light, and activity continuously and send them to the same system. When breeding drops or animals behave oddly, the record already holds the room's conditions for the preceding days. They sit next to the cage data.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Running it</h2>
+        <h2 id="section-running-it">Running it</h2>
         <p>MyVivarium is a PHP and MySQL web application with a JavaScript front end. It runs on ordinary cloud hosting for about $6 a month. With the scripts and guides in the repository, a standard installation takes a few hours. Each facility runs its own copy, so its data never sits on anyone else's server. It encrypts connections, stores passwords hashed, and controls access by role. The code is available under the LGPL, and bugs and feature requests go through GitHub.</p>
       </section>
 
       <section class="mb-5">
-        <h2>Version 2</h2>
+        <h2 id="section-version-2">Version 2</h2>
         <p>The second version comes packaged with Docker, so a lab can bring it up without configuring a server by hand. It also ships with a Playwright test suite that exercises the main workflows in a real browser. It is in staged deployment at the University of Dayton in 2026.</p>
 
         <p>You can try it on the <a href="https://demo.myvivarium.online" target="_blank" rel="noopener">live demo</a> or read the source at <a href="https://github.com/myvivarium/MyVivarium" target="_blank" rel="noopener">github.com/myvivarium</a>.</p>
@@ -405,11 +412,9 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
-    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="../terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script defer src="../scripts/enhance.js?v=4"></script>
 </body>
 </html>

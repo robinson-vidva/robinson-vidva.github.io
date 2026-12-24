@@ -42,7 +42,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=45" rel="stylesheet">
+  <link href="style.css?v=46" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -225,13 +225,13 @@
 </head>
 <body class="articles-index">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="index.html">
       <img src="images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span>Menu</span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
@@ -249,7 +249,7 @@
 <header class="bg-secondary text-white text-center py-5">
   <div class="container">
     <h1 class="display-4">Articles</h1>
-    <p class="lead">Long-form writing on computational biology and the tools behind the research</p>
+    <p class="lead">Notes on modeling, data analysis and research software</p>
   </div>
 </header>
 <main class="container my-4" id="main">
@@ -261,13 +261,9 @@
       <div class="article-meta">
         <span class="badge badge-publication">Methods</span>
         <span class="text-muted">September 10, 2026</span>
-        <span class="text-muted ms-2 view-count" data-path="/articles/gene-set-over-representation-analysis.html"><span class="view-number">&mdash;</span> views</span>
       </div>
       <h3><a href="articles/gene-set-over-representation-analysis.html">Over-representation analysis: what the numbers mean</a></h3>
       <p>What a gene-set enrichment result says and does not say: the three inputs, the test with worked numbers, multiple-testing correction, why GO, Reactome, and Hallmark disagree, and how to run it in the browser.</p>
-      <a href="articles/gene-set-over-representation-analysis.html" class="curriculum-toggle" style="border:none; background:none;">
-        Read full article 
-      </a>
     </div>
 
     <!-- Article 2: Drug Repositioning -->
@@ -275,13 +271,9 @@
       <div class="article-meta">
         <span class="badge badge-publication">Drug Discovery</span>
         <span class="text-muted">February 1, 2026</span>
-        <span class="text-muted ms-2 view-count" data-path="/articles/drug-repositioning-computational-approaches.html"><span class="view-number">—</span> views</span>
       </div>
       <h3><a href="articles/drug-repositioning-computational-approaches.html">Drug Repositioning Through Computational Modeling</a></h3>
       <p>A practitioner’s account of using pathway models to find new uses for existing drugs in rheumatoid arthritis and cancer: what the models predicted, how they were checked, and where they fell short.</p>
-      <a href="articles/drug-repositioning-computational-approaches.html" class="curriculum-toggle" style="border:none; background:none;">
-        Read full article 
-      </a>
     </div>
 
     <!-- Article: Digital twins -->
@@ -289,13 +281,9 @@
       <div class="article-meta">
         <span class="badge badge-publication">Research</span>
         <span class="text-muted">April 15, 2025</span>
-        <span class="text-muted ms-2 view-count" data-path="/articles/digital-twin-leukemia-patient.html"><span class="view-number">&mdash;</span> views</span>
       </div>
       <h3><a href="articles/digital-twin-leukemia-patient.html">Digital twins in medicine, with a leukemia example</a></h3>
       <p>What a digital twin is, with examples from cardiology, diabetes, and immunology, and a worked example: a pathway model built from each of 100 AML genomes, a BET inhibitor simulated in it, and the result read as four quadrants.</p>
-      <a href="articles/digital-twin-leukemia-patient.html" class="curriculum-toggle" style="border:none; background:none;">
-        Read full article 
-      </a>
     </div>
 
     <!-- Article 1: MyVivarium -->
@@ -303,13 +291,9 @@
       <div class="article-meta">
         <span class="badge badge-publication">Tools</span>
         <span class="text-muted">January 25, 2025</span>
-        <span class="text-muted ms-2 view-count" data-path="/articles/myvivarium-lab-animal-management.html"><span class="view-number">—</span> views</span>
       </div>
       <h3><a href="articles/myvivarium-lab-animal-management.html">MyVivarium: Lab Animal Colony Management</a></h3>
       <p>Why an open-source colony system for small labs, what it does at the rack, and what changed in version 2. Published in <em>Computational and Structural Biotechnology Journal</em>.</p>
-      <a href="articles/myvivarium-lab-animal-management.html" class="curriculum-toggle" style="border:none; background:none;">
-        Read full article 
-      </a>
     </div>
 
   </section>
@@ -332,11 +316,9 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
-    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<script defer src="scripts/enhance.js?v=4"></script>
 </body>
 </html>

@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=45" rel="stylesheet">
+  <link href="style.css?v=46" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -193,15 +193,15 @@
   </script>
 
 </head>
-<body>
+<body class="page-research">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="index.html">
       <img src="images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span>Menu</span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
@@ -233,7 +233,7 @@
         <button class="btn btn-outline-primary btn-sm" aria-pressed="false" onclick="filterItems('patent', event)">Patents</button>
       </div>
       <div class="toolbar-tools">
-        <input type="text" class="search-input" id="search-input" placeholder="Search by keyword, author, or year…" aria-label="Search publications">
+        <input type="search" class="search-input" id="search-input" placeholder="Title, author or year" aria-label="Search publications">
         <div class="sort-select">
           <label for="sort-order">Sort</label>
           <select class="form-select form-select-sm" id="sort-order" onchange="sortItems(this.value)">
@@ -242,11 +242,12 @@
           </select>
         </div>
       </div>
+      <button type="button" id="reset-results" hidden>Clear filters</button>
     </div>
 
-  <div id="research-list">
+  <div id="research-list" tabindex="-1">
     <div class="pagination-info mb-3">
-      <span id="showing-info" style="visibility: hidden;">Showing 1-10 of 29 items</span>
+      <span id="showing-info" role="status"></span>
     </div>
     <ul>
       <!-- 2025 Presentations -->
@@ -418,7 +419,6 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
-    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
@@ -432,9 +432,11 @@
 
   function getFilteredItems() {
     const items = Array.from(document.querySelectorAll('.research-item'));
+    const words = currentSearch.split(/\s+/);
     return items.filter(item => {
       const matchesType = currentFilter === 'all' || item.dataset.type === currentFilter;
-      const matchesSearch = !currentSearch || item.textContent.toLowerCase().includes(currentSearch);
+      const text = item.textContent.toLowerCase();
+      const matchesSearch = words.every(word => text.includes(word));
       return matchesType && matchesSearch;
     });
   }
@@ -477,13 +479,13 @@
     // Update showing info
     const showingInfo = document.getElementById('showing-info');
     if (totalItems === 0) {
-      showingInfo.textContent = 'No items found';
+      showingInfo.textContent = 'No matches. Try fewer words or select All.';
     } else {
       showingInfo.textContent = `Showing ${startIndex + 1}-${endIndex} of ${totalItems} items`;
     }
-    showingInfo.style.visibility = 'visible';
 
     // Update pagination controls
+    document.getElementById('reset-results').hidden = !currentSearch && currentFilter === 'all' && currentSort === 'newest';
     updatePagination(totalPages);
   }
 
@@ -496,21 +498,22 @@
     // Previous button
     const prevLi = document.createElement('li');
     prevLi.className = `page-item ${currentPage === 1 ? 'disabled' : ''}`;
-    prevLi.innerHTML = `<a class="page-link" href="#" onclick="goToPage(${currentPage - 1}); return false;" aria-label="Previous"><span aria-hidden="true">&laquo;</span></a>`;
+    prevLi.innerHTML = `<a class="page-link" href="#" onclick="goToPage(${currentPage - 1}); return false;" aria-label="Previous" ${currentPage === 1 ? 'aria-disabled="true" tabindex="-1"' : ''}><span aria-hidden="true">&laquo;</span></a>`;
     paginationContainer.appendChild(prevLi);
 
     // Page numbers
     for (let i = 1; i <= totalPages; i++) {
       const li = document.createElement('li');
       li.className = `page-item ${i === currentPage ? 'active' : ''}`;
-      li.innerHTML = `<a class="page-link" href="#" onclick="goToPage(${i}); return false;">${i}</a>`;
+      if (i === currentPage) li.setAttribute('aria-current', 'page');
+      li.innerHTML = `<a class="page-link"  href="#" onclick="goToPage(${i}); return false;">${i}</a>`;
       paginationContainer.appendChild(li);
     }
 
     // Next button
     const nextLi = document.createElement('li');
     nextLi.className = `page-item ${currentPage === totalPages ? 'disabled' : ''}`;
-    nextLi.innerHTML = `<a class="page-link" href="#" onclick="goToPage(${currentPage + 1}); return false;" aria-label="Next"><span aria-hidden="true">&raquo;</span></a>`;
+    nextLi.innerHTML = `<a class="page-link" href="#" onclick="goToPage(${currentPage + 1}); return false;" aria-label="Next" ${currentPage === totalPages ? 'aria-disabled="true" tabindex="-1"' : ''}><span aria-hidden="true">&raquo;</span></a>`;
     paginationContainer.appendChild(nextLi);
   }
 
@@ -518,7 +521,9 @@
     currentPage = page;
     updateDisplay();
     // Scroll to top of research list
-    document.getElementById('research-list').scrollIntoView({ behavior: 'smooth' });
+    const results = document.getElementById('research-list');
+    results.focus({ preventScroll: true });
+    results.scrollIntoView({ block: 'start' });
   }
 
   function filterItems(type, event) {
@@ -550,6 +555,13 @@
   // Initialize on page load
   document.addEventListener('DOMContentLoaded', function() {
     updateDisplay();
+    document.getElementById('reset-results').addEventListener('click', () => {
+      const input = document.getElementById('search-input');
+      input.value = currentSearch = '';
+      document.getElementById('sort-order').value = currentSort = 'newest';
+      document.querySelector('.filter-buttons button').click();
+      input.focus();
+    });
     document.getElementById('search-input').addEventListener('input', function() {
       currentSearch = this.value.toLowerCase().trim();
       currentPage = 1;
@@ -557,6 +569,5 @@
     });
   });
 </script>
-<script defer src="scripts/enhance.js?v=4"></script>
 </body>
 </html>

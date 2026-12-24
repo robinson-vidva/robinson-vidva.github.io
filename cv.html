@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=45" rel="stylesheet">
+  <link href="style.css?v=46" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -192,15 +192,15 @@
   }
   </script>
 </head>
-<body>
+<body class="page-cv">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="index.html">
       <img src="images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
+      <span>Menu</span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
@@ -218,18 +218,27 @@
 <header class="bg-secondary text-white text-center py-5">
   <div class="container">
     <h1 class="display-4">Curriculum Vitae</h1>
-    <p class="lead">Experience, education, skills &amp; certifications</p>
-    <div class="mt-3 hero-buttons">
-      <a href="documents/Robinson_Vidva_CV.pdf?v=20261030-1035" target="_blank" rel="noopener" class="btn btn-light text-dark">
-        CV (October 2026 PDF)
-      </a>
-    </div>
+    <p class="lead">Robinson Vidva · Computational biologist</p>
   </div>
 </header>
 <main class="container my-4" id="main">
  <div class="row g-4 g-lg-5 cv-layout">
   <aside class="col-lg-4">
-    <div class="cv-rail">
+    <details class="cv-rail" open>
+      <summary>CV sections, profiles and PDFs</summary>
+      <nav class="cv-rail-nav" aria-label="CV sections">
+        <a href="#work">Work experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#research-focus">Research focus</a>
+        <a href="#software">Software &amp; open-source</a>
+        <a href="#mentoring">Mentoring</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#memberships">Memberships</a>
+        <a href="#languages">Languages</a>
+        <a href="#acknowledgements">Acknowledgements</a>
+        <a href="#references">References</a>
+      </nav>
       <div class="cv-rail-title">Computational Biologist</div>
       <div class="cv-rail-loc">India</div>
       <div class="cv-rail-stats">
@@ -252,20 +261,15 @@
         <a href="https://scholar.google.com/citations?user=xSxXsdAAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
         <a href="https://orcid.org/0000-0002-2604-5448" target="_blank" rel="noopener">ORCID</a>
       </div>
-      <nav class="cv-rail-nav" aria-label="CV sections">
-        <a href="#work">Work experience</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#research-focus">Research focus</a>
-        <a href="#software">Software &amp; open-source</a>
-        <a href="#mentoring">Mentoring</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#memberships">Memberships</a>
-        <a href="#languages">Languages</a>
-        <a href="#acknowledgements">Acknowledgements</a>
-        <a href="#references">References</a>
-      </nav>
-    </div>
+
+    </details>
+    <script>
+      const rail = document.querySelector('.cv-rail');
+      const wide = window.matchMedia('(min-width: 992px)');
+      function fitRail() { rail.open = wide.matches; }
+      fitRail();
+      wide.addEventListener('change', fitRail);
+    </script>
   </aside>
 
   <div class="col-lg-8 cv-main">
@@ -723,7 +727,6 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
-    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
@@ -752,6 +755,5 @@
     }
   });
 </script>
-<script defer src="scripts/enhance.js?v=4"></script>
 </body>
 </html>
