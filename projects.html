@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=44" rel="stylesheet">
+  <link href="style.css?v=45" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -92,7 +92,7 @@
         "email": "hello@robinsonvidva.com",
         "worksFor": {
           "@type": "Organization",
-          "name": "Children's National Hospital"
+          "name": "DigiRobi Solutions"
         },
         "knowsAbout": [
           "Computational biology",
@@ -164,7 +164,7 @@
         "breadcrumb": {
           "@id": "https://robinsonvidva.com/projects.html#breadcrumb"
         },
-        "dateModified": "2026-12-01"
+        "dateModified": "2026-12-24"
       },
       {
         "@type": "BreadcrumbList",
@@ -201,9 +201,9 @@
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
         <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="articles.html">Articles</a></li>
         <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -227,7 +227,7 @@
   <section class="mb-5">
     <h2>Featured work</h2>
     <ul class="featured-list">
-      <li><strong>Preterm brain &amp; cerebellar development</strong>: current computational research at Children's National. <a href="https://doi.org/10.1101/2025.07.22.664624" target="_blank" rel="noopener">bioRxiv 2025 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
+      <li><strong>Preterm brain &amp; cerebellar development</strong>: research conducted at Children's National. <a href="https://doi.org/10.1101/2025.07.22.664624" target="_blank" rel="noopener">bioRxiv 2025 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
       <li><strong>MyVivarium</strong>: first-author open-source lab-animal platform. <a href="https://doi.org/10.1016/j.csbj.2025.01.025" target="_blank" rel="noopener">CSBJ 2025 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
       <li><strong>BEAT AML drug-response prediction &amp; digital twins</strong>: predictions agreed with the laboratory result for 93 of 100 AML patients. <a href="https://doi.org/10.1016/j.leukres.2018.11.010" target="_blank" rel="noopener">Leukemia Research 2019 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
       <li><strong>Defensin &amp; histatin innate-immune modeling</strong>: the two most-cited papers, with 86 of 158 Google Scholar citations (October 2026). <a href="https://doi.org/10.1038/srep01232" target="_blank" rel="noopener">DEFB103, Sci. Rep. 2013 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a> &middot; <a href="https://doi.org/10.1038/srep03904" target="_blank" rel="noopener">Histatin 5, Sci. Rep. 2014 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
@@ -239,10 +239,10 @@
     <h2>Project timeline</h2>
     <div class="timeline-section">
 
-      <div class="timeline-item">
-        <span class="project-period">2025 &ndash; Present &middot; Children's National Hospital (<a href="https://research.childrensnational.org/labs/kratimenos" target="_blank" rel="noopener">Kratimenos Lab <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>) &middot; Research Technician (Bioinformatics)</span>
+      <div class="timeline-item" id="preterm">
+        <span class="project-period">Mar 2025 &ndash; Nov 2026 &middot; Children's National Hospital (<a href="https://research.childrensnational.org/labs/kratimenos" target="_blank" rel="noopener">Kratimenos Lab <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>) &middot; Research Technician (Bioinformatics)</span>
         <h3>Preterm brain &amp; cerebellar development</h3>
-        <p>Bioinformatics and statistical analysis for the lab's research on how preterm birth, necrotizing enterocolitis (NEC), and SIDS affect the developing brain. Curates and quality-controls de-identified clinical datasets (EHR, imaging, laboratory, metabolomic, and transcriptomic data) for two preterm-infant studies, cerebellar development after preterm birth (176 infants) and NEC and brain injury (181 infants), and relates clinical exposures to brain development across more than 1,000 serial cranial ultrasound scans using linear, mixed-effects, segmented, logistic, and modified Poisson models. Builds reproducible RNA-seq pipelines for mouse and human cerebellar studies (differential expression, pathway, and GO enrichment). Quantifies rodent behavior with DeepLabCut and B-SOiD in a mouse model of prematurity insults (maternal immune activation and neonatal hypoxia) and its early-rehabilitation extension, and develops statistical and machine-learning models on Erasmus Ladder motor-coordination data from 160 preterm mice. Supports an astrocytoma immunotherapy project in another laboratory in the center with RNA-seq analysis. Figures, tables, sequencing-data repository submissions, and manuscript support for the resulting papers are part of the work.</p>
+        <p>Bioinformatics and statistical analysis for the lab's research on how preterm birth, necrotizing enterocolitis (NEC), and SIDS affect the developing brain. Curated and quality-checked de-identified clinical datasets (EHR, imaging, laboratory, metabolomic, and transcriptomic data) for two preterm-infant studies, cerebellar development after preterm birth (176 infants) and NEC and brain injury (181 infants), and related clinical exposures to brain development across more than 1,000 serial cranial ultrasound scans using linear, mixed-effects, segmented, logistic, and modified Poisson models. Built reproducible RNA-seq pipelines for mouse and human cerebellar studies (differential expression, pathway, and GO enrichment). Quantified rodent behavior with DeepLabCut and B-SOiD in a mouse model of prematurity insults (maternal immune activation and neonatal hypoxia) and its early-rehabilitation extension, and developed statistical and machine-learning models on Erasmus Ladder motor-coordination data from 160 preterm mice. Supported an astrocytoma immunotherapy project in another laboratory in the center with RNA-seq analysis. Figures, tables, sequencing-data repository submissions, and manuscript support for the resulting papers were part of the work.</p>
         <div class="project-tags">
           <span class="focus-chip">Neurodevelopment</span><span class="focus-chip">Clinical data</span><span class="focus-chip">RNA-seq</span><span class="focus-chip">Behavior analysis</span><span class="focus-chip">Machine learning</span>
         </div>
@@ -261,9 +261,9 @@
       </div>
 
       <div class="timeline-item">
-        <span class="project-period">2021 &ndash; Present &middot; Digirobi Solutions &middot; First author</span>
+        <span class="project-period">2021 &ndash; Present &middot; DigiRobi Solutions &middot; First author</span>
         <h3>MyVivarium: open-source lab-animal platform</h3>
-        <p>First-authored and built the full stack of MyVivarium, an open-source cloud app for managing animal colonies, developed under Digirobi Solutions in collaboration with the Sathyanesan Lab (Dr. Aaron Sathyanesan, University of Dayton). Published in 2025, it provides collaborative tracking, QR-code cage cards, task reminders, and a low-cost IoT system streaming temperature, humidity, light and activity in real time, deployable for roughly the cost of a website. Deployed at three partner labs (200+ animals). Version 2 (Docker, Playwright test suite) is in staged deployment at the University of Dayton (2026).</p>
+        <p>First-authored and built the full stack of MyVivarium, an open-source cloud app for managing animal colonies, developed under DigiRobi Solutions in collaboration with the Sathyanesan Lab (Dr. Aaron Sathyanesan, University of Dayton). Published in 2025, it provides collaborative tracking, QR-code cage cards, task reminders, and a low-cost IoT system streaming temperature, humidity, light and activity in real time, deployable for roughly the cost of a website. Deployed at three partner labs (200+ animals). Version 2 (Docker, Playwright test suite) is in staged deployment at the University of Dayton (2026).</p>
         <div class="project-tags">
           <span class="focus-chip">Full-stack</span><span class="focus-chip">IoT</span><span class="focus-chip">Open source</span>
         </div>
@@ -275,7 +275,7 @@
       </div>
 
       <div class="timeline-item">
-        <span class="project-period">2021 &ndash; 2022 &middot; Digirobi Solutions &middot; Contributing author</span>
+        <span class="project-period">2021 &ndash; 2022 &middot; DigiRobi Solutions &middot; Contributing author</span>
         <h3>Neonatal brain-injury modeling</h3>
         <p>Contributed the mechanistic modeling to a collaborative neonatal-neuroscience study. Built a MATLAB SimBiology kinetic model of calcium/calmodulin&ndash;Src-kinase signaling in cortical neurons under hypoxia (piglet model) and ran a Sobol global sensitivity analysis on it, which identified a post-hypoxia window where modulating Src&ndash;NMDAR kinetics (PP2) limits calcium influx and pro-apoptotic signaling.</p>
         <div class="project-tags">
@@ -287,9 +287,9 @@
       </div>
 
       <div class="timeline-item">
-        <span class="project-period">2019 &ndash; 2022 &middot; Digirobi Solutions &middot; Founder &amp; Lead Computational Biologist</span>
+        <span class="project-period">2019 &ndash; 2022 &middot; DigiRobi Solutions &middot; Founder &amp; Lead Computational Biologist</span>
         <h3>Cancer-nutrition databases &amp; patent (consulting)</h3>
-        <p>Founded Digirobi Solutions, an independent computational-biology and analytics consultancy, serving as the computational biologist on a client's cancer-nutrition project. Mined open and proprietary sources to build the cancer-genomics, drug, and nutrition databases behind the client's nutrigenomics tool, which links dietary compounds to cancer-relevant pathways, and co-invented the resulting granted US and European patents, whose rights were later acquired by another company. The consultancy also supported non-biomedical clients with marketing analytics and full web and server operations.</p>
+        <p>Founded DigiRobi Solutions, an independent computational-biology and analytics consultancy, serving as the computational biologist on a client's cancer-nutrition project. Mined open and proprietary sources to build the cancer-genomics, drug, and nutrition databases behind the client's nutrigenomics tool, which links dietary compounds to cancer-relevant pathways, and co-invented the resulting granted US and European patents, whose rights were later acquired by another company. The consultancy also supported non-biomedical clients with marketing analytics and full web and server operations.</p>
         <div class="project-tags">
           <span class="focus-chip">Nutrigenomics</span><span class="focus-chip">Databases</span><span class="focus-chip">Consulting &amp; IP</span>
         </div>
@@ -299,7 +299,7 @@
         </div>
       </div>
 
-      <div class="timeline-item">
+      <div class="timeline-item" id="immune">
         <span class="project-period">2019 &middot; Cellworks Life &middot; Senior Lead Scientist</span>
         <h3>Multi-cell immuno-oncology biomarker modeling</h3>
         <p>Combined single-cell computational models into multi-cell &ldquo;virtual tissue&rdquo; predicting the chemokine, cytokine and cellular-biomarker profiles of inflamed tissue and the tumor microenvironment. Predictions matched co-culture measurements for 15 of 20 readouts after LPS stimulation and 16 of 20 after Pam3CSK4 stimulation, and the models were also personalized with multiple-myeloma cell-line genomics. Proposed as a high-throughput screen for anti-inflammatory and immuno-oncology therapeutics.</p>

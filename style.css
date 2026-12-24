@@ -1180,3 +1180,63 @@ body { font-size: var(--fs-body); }
 figcaption em, figcaption strong { font-size: inherit !important; }
 .article-page article figcaption, .article-page main figcaption { font-size: var(--fs-small) !important; }
 .article-page article figcaption.text-muted.mt-2, .article-page article .text-muted.mt-2 { font-size: var(--fs-small) !important; }
+
+/* Academic profile and shared page titles */
+:root { --oxide: #964328; --ivory: #faf9f5; }
+body:not(.article-page) header.bg-secondary {
+  background: var(--ivory) !important;
+  border-bottom: 1px solid var(--rule);
+  text-align: left !important;
+  padding: clamp(2rem, 5vw, 4rem) 0 !important;
+}
+body:not(.article-page) header.bg-secondary h1 { color:var(--ink) !important; font-family:var(--serif); }
+body:not(.article-page) header.bg-secondary p { color:var(--ink-soft) !important; font-style:normal; }
+header.bg-secondary .hero-buttons .btn { color:var(--navy) !important; border-color:var(--navy); }
+header.bg-secondary .hero-buttons .btn:hover { color:white !important; background:var(--navy); }
+section h2::before { background:var(--oxide); }
+.timeline-item, .folio details { scroll-margin-top:7rem; }
+.tool-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); }
+
+.page-home { background:var(--ivory); }
+.folio { max-width:1100px; width:90%; margin:auto; color:var(--ink); }
+.folio a { color:var(--link); text-underline-offset:.22em; text-decoration-thickness:1px; }
+.folio a:hover, .folio summary:hover { color:var(--oxide); text-decoration:underline; }
+.folio :focus-visible { outline:3px solid var(--oxide); outline-offset:4px; }
+.opening, .study { display:grid; grid-template-columns:1.65fr 1fr; gap:7%; }
+.opening { padding:clamp(2rem,5vw,4.8rem) 0; align-items:center; }
+.imprint, .folio summary span, .papers em { font:600 .81rem/1.45 var(--mono); color:var(--oxide); }
+.imprint { text-transform:uppercase; letter-spacing:.11em; margin-bottom:.85rem; }
+.opening h1 { font:normal clamp(2.6rem,6vw,5.4rem)/1.06 var(--serif); letter-spacing:-.045em; margin:0 0 1.3rem; color:var(--ink); }
+.opening .statement { font:normal clamp(1.4rem,2vw,1.85rem)/1.33 var(--serif); color:var(--ink); }
+.opening p:last-child { margin:0; }
+.opening aside { border-left:1px solid var(--rule-strong); padding-left:clamp(1.5rem,4vw,4rem); }
+.opening strong { font:600 1.38rem var(--serif); }
+.opening aside p { color:var(--ink-soft); }
+.opening aside a { display:block; padding:.48rem 0; border-top:1px solid var(--rule); text-decoration:none; }
+.page-home main.folio section { border-top:2px solid var(--ink); padding:1.6rem 0 3.2rem; }
+.folio-heading { display:flex; gap:.65rem; flex-wrap:wrap; align-items:baseline; justify-content:space-between; margin-bottom:1.4rem; }
+.folio-heading h2 { font:normal clamp(1.85rem,3.4vw,2.65rem)/1.15 var(--serif); margin:0; letter-spacing:-.025em; color:var(--ink); }
+.folio-heading h2::before { display:none; }
+.folio summary::-webkit-details-marker { display:none; }
+.folio details, .catalog > div { border-top:1px solid var(--rule-strong); }
+.folio summary { display:flex; align-items:center; gap:1.1rem; padding:1rem 0; cursor:pointer; font:600 1.1rem var(--sans); list-style:none; }
+.folio summary::after { content:'+'; margin-left:auto; font:normal 1.6rem var(--mono); color:var(--oxide); }
+.folio details[open] summary::after { content:'−'; }
+.study { padding:.55rem 0 2rem 2.15rem; }
+.study h3 { font:normal clamp(1.45rem,2.3vw,1.9rem)/1.25 var(--serif); margin:0 0 .8rem; }
+.papers a { display:block; font:600 1.14rem/1.35 var(--serif); text-decoration:none; }
+.papers a + a { margin-top:1.4rem; }
+.papers em { display:block; margin-bottom:.3rem; }
+.catalog > div { display:grid; grid-template-columns:1fr 3fr 1fr; gap:1rem; padding:1.1rem 0; }
+.catalog a:first-child { font:600 1.2rem var(--serif); }
+.catalog a:last-child { text-align:right; }
+.folio .inquiries { border-top:1px solid var(--rule-strong); padding:2rem 0; font:normal 1.4rem/1.5 var(--serif); }
+@media(max-width:760px) {
+  .opening, .study, .catalog > div { grid-template-columns:1fr; gap:1.45rem; }
+  .opening aside { border:0; padding:0; }
+  .opening aside a { display:inline-block; border:0; padding:.6rem 1rem .6rem 0; }
+  .study { padding-left:0; }
+  .catalog > div { gap:.4rem; }
+  .catalog a:last-child { text-align:left; }
+  .folio summary { gap:.6rem; font-size:1rem; }
+}
