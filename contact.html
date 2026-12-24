@@ -39,7 +39,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=47" rel="stylesheet">
+  <link href="style.css?v=44" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -95,7 +95,7 @@
         "email": "hello@robinsonvidva.com",
         "worksFor": {
           "@type": "Organization",
-          "name": "DigiRobi Solutions"
+          "name": "Children's National Hospital"
         },
         "knowsAbout": [
           "Computational biology",
@@ -170,7 +170,7 @@
         "mainEntity": {
           "@id": "https://robinsonvidva.com/#person"
         },
-        "dateModified": "2026-12-24"
+        "dateModified": "2026-10-20"
       },
       {
         "@type": "BreadcrumbList",
@@ -194,22 +194,22 @@
   }
   </script>
 </head>
-<body class="page-contact">
+<body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="index.html">
       <img src="images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
-      <span>Menu</span><span class="menu-mark" aria-hidden="true"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
         <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="articles.html">Articles</a></li>
         <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
         <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
@@ -220,12 +220,12 @@
 <header class="bg-secondary text-white text-center py-5">
   <div class="container">
     <h1 class="display-4">Contact</h1>
-    <p class="lead">Academic collaborations, research questions and software feedback</p>
+    <p class="lead">Collaborations, tool feedback, consulting, or a research question</p>
   </div>
 </header>
 
 <main class="container my-4" id="main">
-  <p class="mb-4">Email <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a> or use the form below.</p>
+  <p class="mb-4">For feedback on a specific tool, the <a href="tools.html">Tools</a> page links to each project's source. For a paper or preprint, the <a href="research.html">Research</a> page has the full list.</p>
   <div class="row g-4">
 
     <div class="col-lg-7">
@@ -236,11 +236,11 @@
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="mb-3">
             <label for="cf-name" class="form-label">Name</label>
-            <input type="text" class="form-control" id="cf-name" autocomplete="name" name="name" required>
+            <input type="text" class="form-control" id="cf-name" name="name" required>
           </div>
           <div class="mb-3">
             <label for="cf-email" class="form-label">Email</label>
-            <input type="email" class="form-control" id="cf-email" autocomplete="email" name="email" required>
+            <input type="email" class="form-control" id="cf-email" name="email" required>
           </div>
           <div class="mb-3">
             <label for="cf-subject" class="form-label">Subject</label>
@@ -248,10 +248,10 @@
           </div>
           <div class="mb-3">
             <label for="cf-message" class="form-label">Message</label>
-            <textarea class="form-control" id="cf-message" aria-describedby="message-help" name="message" rows="6" minlength="20" required></textarea>
-            <div class="form-text" id="message-help">Please include at least 20 characters.</div>
+            <textarea class="form-control" id="cf-message" name="message" rows="6" minlength="20" required></textarea>
+            <div class="form-text">Please include at least 20 characters.</div>
           </div>
-          <div class="cf-turnstile mb-3" data-size="flexible" data-sitekey="0x4AAAAAADruzhUzi2tfAPBx"></div>
+          <div class="cf-turnstile mb-3" data-sitekey="0x4AAAAAADruzhUzi2tfAPBx"></div>
           <button type="submit" class="btn btn-primary">Send message</button>
           <p id="cf-status" class="mt-3 mb-0" role="status" aria-live="polite"></p>
         </form>
@@ -264,7 +264,7 @@
         <div class="contact-method">
           <div>
             <div class="contact-label">Location</div>
-            <span>DigiRobi Solutions · India</span>
+            <span>Washington, DC area</span>
           </div>
         </div>
         <div class="contact-method">
@@ -324,6 +324,7 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
+    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="terms.html" style="color: inherit;">Terms &amp; Privacy</a></p>
   </div>
 </footer>
@@ -380,5 +381,6 @@
   });
 })();
 </script>
+<script defer src="scripts/enhance.js?v=4"></script>
 </body>
 </html>

@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=47" rel="stylesheet">
+  <link href="style.css?v=44" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -93,7 +93,7 @@
         "email": "hello@robinsonvidva.com",
         "worksFor": {
           "@type": "Organization",
-          "name": "DigiRobi Solutions"
+          "name": "Children's National Hospital"
         },
         "knowsAbout": [
           "Computational biology",
@@ -168,7 +168,7 @@
         "mainEntity": {
           "@id": "https://robinsonvidva.com/#person"
         },
-        "dateModified": "2026-12-24"
+        "dateModified": "2026-12-01"
       },
       {
         "@type": "BreadcrumbList",
@@ -192,22 +192,22 @@
   }
   </script>
 </head>
-<body class="page-cv">
+<body>
 <a class="skip-link" href="#main">Skip to content</a>
-<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="index.html">
       <img src="images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
-      <span>Menu</span><span class="menu-mark" aria-hidden="true"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
         <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="articles.html">Articles</a></li>
         <li class="nav-item"><a class="nav-link active" aria-current="page" href="cv.html">CV</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -218,14 +218,40 @@
 <header class="bg-secondary text-white text-center py-5">
   <div class="container">
     <h1 class="display-4">Curriculum Vitae</h1>
-    <p class="lead">Robinson Vidva · Computational biologist</p>
+    <p class="lead">Experience, education, skills &amp; certifications</p>
+    <div class="mt-3 hero-buttons">
+      <a href="documents/Robinson_Vidva_CV.pdf?v=20261030-1035" target="_blank" rel="noopener" class="btn btn-light text-dark">
+        Open CV (PDF)
+      </a>
+    </div>
   </div>
 </header>
 <main class="container my-4" id="main">
  <div class="row g-4 g-lg-5 cv-layout">
   <aside class="col-lg-4">
-    <details class="cv-rail" open>
-      <summary>CV sections, profiles and PDFs</summary>
+    <div class="cv-rail">
+      <div class="cv-rail-title">Computational Biologist</div>
+      <div class="cv-rail-loc">Washington, DC area</div>
+      <div class="cv-rail-stats">
+        <div><b>16+</b><span>Years</span></div>
+        <div><b>9</b><span>Papers</span></div>
+        <div><b>3</b><span>Patents granted</span></div>
+        <div><b>14</b><span>Abstracts</span></div>
+        <div><b>150+</b><span>Citations</span></div>
+      </div>
+      <a href="documents/Robinson_Vidva_CV.pdf?v=20261030-1035" target="_blank" rel="noopener" class="btn btn-primary cv-rail-dl">
+        Download CV (PDF)
+      </a>
+      <a href="documents/Robinson_Vidva_Resume.pdf?v=20261030-1035" target="_blank" rel="noopener" class="btn btn-outline-primary cv-rail-dl">
+        Download resume (2-page PDF)
+      </a>
+      <div class="cv-rail-links">
+        <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a>
+        <a href="https://www.linkedin.com/in/robinson-vidva/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/robinson-vidva" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=xSxXsdAAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-2604-5448" target="_blank" rel="noopener">ORCID</a>
+      </div>
       <nav class="cv-rail-nav" aria-label="CV sections">
         <a href="#work">Work experience</a>
         <a href="#education">Education</a>
@@ -239,45 +265,13 @@
         <a href="#acknowledgements">Acknowledgements</a>
         <a href="#references">References</a>
       </nav>
-      <div class="cv-rail-title">Computational Biologist</div>
-      <div class="cv-rail-loc">India</div>
-      <div class="cv-rail-stats">
-        <div><b>16+</b><span>Years</span></div>
-        <div><b>9</b><span>Papers</span></div>
-        <div><b>3</b><span>Patents granted</span></div>
-        <div><b>14</b><span>Abstracts</span></div>
-        <div><b>150+</b><span>Citations</span></div>
-      </div>
-      <a href="documents/Robinson_Vidva_CV.pdf?v=20261030-1035" target="_blank" rel="noopener" class="btn btn-primary cv-rail-dl">
-        CV (October 2026 PDF)
-      </a>
-      <a href="documents/Robinson_Vidva_Resume.pdf?v=20261030-1035" target="_blank" rel="noopener" class="btn btn-outline-primary cv-rail-dl">
-        Résumé (October 2026 PDF)
-      </a>
-      <div class="cv-rail-links">
-        <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a>
-        <a href="https://www.linkedin.com/in/robinson-vidva/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/robinson-vidva" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://scholar.google.com/citations?user=xSxXsdAAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="https://orcid.org/0000-0002-2604-5448" target="_blank" rel="noopener">ORCID</a>
-      </div>
-
-    </details>
-    <script>
-      const rail = document.querySelector('.cv-rail');
-      const wide = window.matchMedia('(min-width: 992px)');
-      function fitRail() { rail.open = wide.matches; }
-      fitRail();
-      wide.addEventListener('change', fitRail);
-    </script>
+    </div>
   </aside>
 
   <div class="col-lg-8 cv-main">
 
   <section class="mb-5">
-    <p class="lead-text">I’m a computational biologist with more than 16 years of experience in systems biology, precision oncology and pediatric neurodevelopment. I now run DigiRobi Solutions in India.</p>
-    <p>At Children’s National Hospital, I integrated clinical, imaging and molecular data to study brain development after preterm birth. At Cellworks, I led a team of 12 scientists developing models of treatment response.</p>
-    <p>My work includes nine peer-reviewed articles, 14 conference abstracts and two drug combinations covered by three US and European patent grants. I also developed MyVivarium, an open-source platform for managing laboratory animal colonies.</p>
+    <p class="lead-text">Computational biologist and bioinformatics scientist with more than 16 years of experience across systems biology modeling, multi-omics analysis, machine learning, and biostatistics for computational oncology, immuno-oncology, drug discovery, and pediatric neurodevelopment. Twelve years building and leading precision-oncology and immunology modeling platforms at Cellworks, three years running an independent consultancy, and, since 2025, bioinformatics and biostatistics for a neonatal neuroscience laboratory at Children's National Hospital. Integrates mutational, gene-expression, imaging, and clinical data to model treatment response and identify biomarkers. Managed a team of 12 scientists. First author of one and co-author of eight further peer-reviewed journal articles and 14 conference abstracts (150+ citations); named inventor on two patented method-of-use drug combinations (three grants, US and European) and three published patent applications; developer of open-source research tools, including a published lab-animal colony management platform.</p>
   </section>
 
   <section class="mb-5" id="work">
@@ -285,22 +279,16 @@
     <div class="timeline-section">
 
       <div class="timeline-item">
-        <h3>Founder, DigiRobi Solutions</h3>
-        <p class="job-meta">Current &middot; India</p>
-        <p>Resumed my computational biology practice in India after working in the Kratimenos Lab.</p>
-      </div>
-
-      <div class="timeline-item">
         <h3>Research Technician (Bioinformatics), <a href="https://www.childrensnational.org" target="_blank" rel="noopener">Children's National Hospital <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></h3>
-        <p class="job-meta">Mar 2025 &ndash; Nov 30, 2026 &middot; <a href="https://research.childrensnational.org/labs/kratimenos" target="_blank" rel="noopener">Kratimenos Lab <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>, Sheikh Zayed Institute for Pediatric Surgical Innovation &middot; Washington, DC</p>
+        <p class="job-meta">Mar 2025 - Present &middot; <a href="https://research.childrensnational.org/labs/kratimenos" target="_blank" rel="noopener">Kratimenos Lab <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>, Sheikh Zayed Institute for Pediatric Surgical Innovation &middot; Washington, DC</p>
         <div class="collapse show" id="job-cnh">
           <ul>
-            <li>Quality-checked and integrated the de-identified clinical datasets (electronic health record (EHR), imaging, laboratory, metabolomic, and transcriptomic data) for two preterm-infant studies: cerebellar development after preterm birth (176 infants) and necrotizing enterocolitis and brain injury (181 infants).</li>
-            <li>Ran the statistical analyses relating clinical exposures to brain development in those cohorts, including more than 1,000 serial cranial ultrasound scans, using linear, mixed-effects, segmented, logistic, and modified Poisson models to evaluate cerebellar growth, MRI findings, and neurodevelopmental outcomes, with stratification and sensitivity analyses.</li>
-            <li>Built and maintained reproducible RNA-seq pipelines for mouse and human cerebellar studies of prematurity insults, necrotizing enterocolitis, and sudden infant death syndrome; ran differential expression, pathway, and Gene Ontology (GO) enrichment analyses.</li>
-            <li>Quantified rodent behavior with DeepLabCut and B-SOiD in a mouse model of prematurity insults (maternal immune activation and neonatal hypoxia) and its early rehabilitation extension. Developed statistical and machine-learning models on Erasmus Ladder data on motor coordination from 160 preterm mice.</li>
-            <li>Provided RNA-seq analysis for an astrocytoma immunotherapy study run by a collaborating laboratory in the center.</li>
-            <li>Prepared figures, tables, and sequencing-data repository submissions for the laboratory's manuscripts, and checked them against the deposited data.</li>
+            <li>Quality-check and integrate the de-identified clinical datasets (electronic health record (EHR), imaging, laboratory, metabolomic, and transcriptomic data) for two preterm-infant studies: cerebellar development after preterm birth (176 infants) and necrotizing enterocolitis and brain injury (181 infants).</li>
+            <li>Run the statistical analyses relating clinical exposures to brain development in those cohorts, including more than 1,000 serial cranial ultrasound scans, using linear, mixed-effects, segmented, logistic, and modified Poisson models to evaluate cerebellar growth, MRI findings, and neurodevelopmental outcomes, with stratification and sensitivity analyses.</li>
+            <li>Build and maintain reproducible RNA-seq pipelines for mouse and human cerebellar studies of prematurity insults, necrotizing enterocolitis, and sudden infant death syndrome; run differential expression, pathway, and Gene Ontology (GO) enrichment analyses.</li>
+            <li>Quantify rodent behavior with DeepLabCut and B-SOiD in a mouse model of prematurity insults (maternal immune activation and neonatal hypoxia) and its early rehabilitation extension. Develop statistical and machine-learning models on Erasmus Ladder data on motor coordination from 160 preterm mice.</li>
+            <li>Provide RNA-seq analysis for an astrocytoma immunotherapy study run by a collaborating laboratory in the center.</li>
+            <li>Prepare figures, tables, and sequencing-data repository submissions for the laboratory's manuscripts, and check them against the deposited data.</li>
             <li>Co-authored a review on immune modulation in skin cancer, contributing the cancer-immunology content and figures (Frontiers in Immunology, 2025).</li>
           </ul>
         </div>
@@ -324,7 +312,7 @@
       </div>
 
       <div class="timeline-item">
-        <h3>Founder & Lead Computational Biologist, <a href="https://robinsonmax.wixsite.com/digirobi" target="_blank" rel="noopener">DigiRobi Solutions <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></h3>
+        <h3>Founder & Lead Computational Biologist, <a href="https://robinsonmax.wixsite.com/digirobi" target="_blank" rel="noopener">Digirobi Solutions <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></h3>
         <p class="job-meta">Sep 2019 - Jun 2022 &middot; Bengaluru, India</p>
         <div class="collapse" id="job-digirobi">
           <ul>
@@ -608,7 +596,7 @@
   <!-- Mentoring -->
   <section class="mb-5" id="mentoring">
     <h2>Mentoring</h2>
-    <p>Mentored more than 25 junior scientists and engineers at Cellworks Life and DigiRobi Solutions (2014&ndash;2022), and designed and delivered more than 15 internal training sessions on computational biology, data analytics, and modeling methods (2014&ndash;2019).</p>
+    <p>Mentored more than 25 junior scientists and engineers at Cellworks Life and Digirobi Solutions (2014&ndash;2022), and designed and delivered more than 15 internal training sessions on computational biology, data analytics, and modeling methods (2014&ndash;2019).</p>
   </section>
 
   <!-- Certifications (merged from former certifications page) -->
@@ -727,6 +715,7 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
+    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
@@ -755,5 +744,6 @@
     }
   });
 </script>
+<script defer src="scripts/enhance.js?v=4"></script>
 </body>
 </html>

@@ -50,7 +50,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
   <link rel="preload" href="../fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="../style.css?v=47" rel="stylesheet">
+  <link href="../style.css?v=44" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -103,7 +103,7 @@
         "email": "hello@robinsonvidva.com",
         "worksFor": {
           "@type": "Organization",
-          "name": "DigiRobi Solutions"
+          "name": "Children's National Hospital"
         },
         "knowsAbout": [
           "Computational biology",
@@ -274,20 +274,20 @@
 </head>
 <body class="article-page">
 <a class="skip-link" href="#main">Skip to content</a>
-<nav aria-label="Main" class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="../index.html">
       <img src="../images/Original.png" alt="Robinson Vidva" width="360" height="120" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu">
-      <span>Menu</span><span class="menu-mark" aria-hidden="true"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link" href="../research.html">Research</a></li>
         <li class="nav-item"><a class="nav-link" href="../projects.html">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="../tools.html">Tools</a></li>
         <li class="nav-item"><a class="nav-link active" aria-current="page" href="../articles.html">Articles</a></li>
         <li class="nav-item"><a class="nav-link" href="../cv.html">CV</a></li>
         <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
@@ -307,6 +307,7 @@
       <span class="badge bg-light text-dark">Computational Biology</span>
       <span class="text-white-50 ms-3">February 1, 2026</span>
       <span class="text-white-50 ms-3">8 min read</span>
+      <span class="text-white-50 ms-3 view-count" id="article-views"><span class="view-number">—</span> views</span>
     </div>
   </div>
 </header>
@@ -316,17 +317,8 @@
   <div class="row">
     <div class="col-lg-8 mx-auto">
 
-      <details class="contents"><summary>In this article</summary>
-        <nav aria-label="In this article">
-          <a href="#section-building-a-disease-you-can-run">Building a disease you can run</a>
-          <a href="#section-inflammation-first">Inflammation first</a>
-          <a href="#section-cancer-from-a-combination-to-a-patient">Cancer: from a combination to a patient</a>
-          <a href="#section-plant-compounds-alongside-chemotherapy">Plant compounds alongside chemotherapy</a>
-          <a href="#section-advice-for-someone-starting-now">Advice for someone starting now</a>
-        </nav>
-      </details>
       <section class="mb-5">
-        <p class="lead">One question ran through most of the first twelve years of this work, asked in different diseases. Which of the drugs we already have could work on a condition they were not made for? This piece describes how we approached it at Cellworks and later at DigiRobi Solutions. It also covers what the models got right and where they stopped being useful.</p>
+        <p class="lead">One question ran through most of the first twelve years of this work, asked in different diseases. Which of the drugs we already have could work on a condition they were not made for? This piece describes how we approached it at Cellworks and later at Digirobi Solutions. It also covers what the models got right and where they stopped being useful.</p>
 
         <p>Repositioning is attractive for a plain reason. An approved drug comes with years of safety, dosing, and manufacturing data. Most of the expensive unknowns are therefore already settled. What is not settled is whether it will work somewhere new. That is a prediction problem, and it is where modeling helps.</p>
 
@@ -425,7 +417,7 @@
       </section>
 
       <section class="mb-5">
-        <h2 id="section-building-a-disease-you-can-run">Building a disease you can run</h2>
+        <h2>Building a disease you can run</h2>
         <p>The models were networks of ordinary differential equations assembled from published experiments. A cell type was a set of signaling, metabolic, and transcriptional pathways. A disease was that network with the relevant genes pushed up or down. For rheumatoid arthritis the unit was the inflamed joint, so the model held eight cell types exchanging cytokines. For cancer the unit was a single tumor cell with its mutations written in.</p>
 
         <p>Drugs entered the model the way they act on cells: as inhibition or activation of their known targets. Their downstream effects came from the literature. Over several years we built a library of about 200 drug models. Each held its targets, mechanism, pharmacokinetics, and known resistance routes. We could write a drug once and then apply it to any disease network. That reuse is what made repositioning practical.</p>
@@ -434,14 +426,14 @@
       </section>
 
       <section class="mb-5">
-        <h2 id="section-inflammation-first">Inflammation first</h2>
+        <h2>Inflammation first</h2>
         <p>The first work in this area, in 2008, was a model of how a soluble epoxide hydrolase inhibitor dampens inflammatory signaling <sup><a href="#ref-1">[1]</a></sup>. The rheumatoid arthritis program grew out of it. We used the joint model to search for approved drug pairs whose effects converged on the pathways driving the disease. Two combinations looked synergistic in the model. When tested in a mouse collagen-induced arthritis model, one of them reduced disease progression <sup><a href="#ref-2">[2]</a>, <a href="#ref-3">[3]</a></sup>. The compositions were filed as patent applications <sup><a href="#ref-4">[4]</a>, <a href="#ref-5">[5]</a></sup>.</p>
 
         <p>The same modeling fed into collaborations on oral mucosal inflammation. There the question was how two antimicrobial peptides, beta-defensin 3 and histatin 5, change immune cells' chemokine response to a bacterial protein <sup><a href="#ref-6">[6]</a>, <a href="#ref-7">[7]</a></sup>. Those were not repositioning studies. Still, they were good tests of whether a multi-cell model could reproduce what a laboratory measured.</p>
       </section>
 
       <section class="mb-5">
-        <h2 id="section-cancer-from-a-combination-to-a-patient">Cancer: from a combination to a patient</h2>
+        <h2>Cancer: from a combination to a patient</h2>
         <p>In oncology we pointed the same machinery at tumors. One early result combined three drugs from outside oncology: nelfinavir (an HIV protease inhibitor), metformin, and rosuvastatin. The combination was for cancers with PTEN or TP53 aberrations. In the model the three acted together on survival pathways those tumors depend on. We drafted the claims for that patent and took it through the examiner's objections; it was granted in 2018 <sup><a href="#ref-8">[8]</a></sup>.</p>
 
         <p>We wanted to test predictions against patients rather than cell lines. For that we worked with the Beat AML project at Oregon Health &amp; Science University. For each patient, we wrote the mutations and copy-number changes into the tumor-cell network and applied the drug in the model. We then compared the predicted response with how that patient's cells responded to the same drug in the laboratory. For the BET inhibitor JQ1, the prediction agreed with the laboratory result in 93 of 100 patients <sup><a href="#ref-9">[9]</a></sup>. We ran the same comparison for venetoclax, CDK4/6 inhibitors, IDH inhibitors, and dasatinib <sup><a href="#ref-10">[10]</a>, <a href="#ref-11">[11]</a>, <a href="#ref-12">[12]</a>, <a href="#ref-13">[13]</a></sup>. The JQ1 study is walked through in detail in <a href="digital-twin-leukemia-patient.html">Digital twins in medicine, with a leukemia example</a>.</p>
@@ -452,12 +444,12 @@
       </section>
 
       <section class="mb-5">
-        <h2 id="section-plant-compounds-alongside-chemotherapy">Plant compounds alongside chemotherapy</h2>
-        <p>At DigiRobi Solutions (2019 to 2022), we applied the approach to a different pool of compounds. For a nutrigenomics platform we assembled databases of cancer genomics, drugs, and plant-derived compounds. We then modeled which of those compounds act on pathways complementary to standard treatments for blood cancers. A granted US patent and its European counterpart cover the resulting combinations <sup><a href="#ref-15">[15]</a>, <a href="#ref-16">[16]</a></sup>. As the note above says, these are patent claims and model results, not treatment advice.</p>
+        <h2>Plant compounds alongside chemotherapy</h2>
+        <p>At Digirobi Solutions (2019 to 2022), we applied the approach to a different pool of compounds. For a nutrigenomics platform we assembled databases of cancer genomics, drugs, and plant-derived compounds. We then modeled which of those compounds act on pathways complementary to standard treatments for blood cancers. A granted US patent and its European counterpart cover the resulting combinations <sup><a href="#ref-15">[15]</a>, <a href="#ref-16">[16]</a></sup>. As the note above says, these are patent claims and model results, not treatment advice.</p>
       </section>
 
       <section class="mb-5">
-        <h2 id="section-advice-for-someone-starting-now">Advice for someone starting now</h2>
+        <h2>Advice for someone starting now</h2>
         <ul>
           <li><strong>Validate before you predict.</strong> A model that has not reproduced known experiments has no business suggesting new ones.</li>
           <li><strong>Keep the mechanism readable.</strong> Partners acted on predictions they could trace through the network, not on scores.</li>
@@ -559,9 +551,11 @@
       <a href="https://www.researchgate.net/profile/Robinson-Vidva" target="_blank" rel="noopener" title="ResearchGate" aria-label="View Robinson Vidva on ResearchGate" class="social-icon"><i class="fab fa-researchgate fa-2x" aria-hidden="true"></i></a>
     </div>
     <p class="mb-1">Email: <a href="mailto:hello@robinsonvidva.com">hello@robinsonvidva.com</a></p>
+    <p class="mb-1 site-views-footer"><span class="page-views">—</span> views on this page &middot; <span id="total-site-views">—</span> site total</p>
     <p class="mb-0">&copy; 2024-2026 Robinson Vidva. All rights reserved. | <a href="../terms.html" style="color: inherit;">Terms & Privacy</a></p>
   </div>
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script defer src="../scripts/enhance.js?v=4"></script>
 </body>
 </html>
