@@ -185,6 +185,28 @@
     ]
   }
   </script>
+  <style>
+    .profile { display:grid; grid-template-columns: 1.45fr 1fr; gap:4%; align-items:center; max-width:1120px; width:90%; margin:auto; }
+    .profile h1 { margin-top:0; line-height:1.08; }
+    .profile .summary { font:1.18rem/1.6 var(--serif); max-width:52ch; margin:1.25rem 0; }
+    .profile svg { width:100%; }
+    .profile .hero-buttons { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; }
+    .profile a { color:white; text-underline-offset:4px; }
+    .profile a.btn { text-decoration:none; border:1px solid #badfec; }
+    .profile a:focus-visible { outline:3px solid #ffcf78; outline-offset:5px; }
+    .page-home .tool-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%, 17rem),1fr)); }
+    .page-home .tool-actions a { display:inline-flex; align-items:center; gap:.4rem; min-height:44px; }
+    @media(max-width:900px) {
+      .profile { display:block; text-align:center; }
+      .profile svg { display:none; }
+      .profile .summary { margin-inline:auto; }
+      .profile .hero-buttons { justify-content:center; }
+    }
+    @media(max-width:560px) {
+      .profile .hero-buttons { flex-direction:column; }
+      .profile .btn { width:100%; max-width:18rem; box-sizing:border-box; }
+    }
+  </style>
 </head>
 <body class="page-home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -209,36 +231,44 @@
     </div>
   </div>
 </nav>
-<header class="bg-secondary text-white text-center py-5">
-  <div class="container">
-    <h1 class="display-4">Robinson Vidva</h1>
-    <p class="lead">Computational Biologist</p>
-    <p class="hero-tagline">Making sense of biological data</p>
-    <div class="mt-3 hero-buttons">
-      <a href="tools.html" class="btn btn-light text-dark me-2">
-        Explore the tools
-      </a>
-      <a href="research.html" class="btn btn-outline-light">
-        Research &amp; publications
-      </a>
+<header class="bg-secondary">
+  <div class="profile">
+    <div>
+      <p class="lead">Computational biologist</p>
+      <h1>Robinson Vidva</h1>
+      <p class="summary">I study how preterm birth shapes brain development by connecting patterns in gene expression and metabolism with changes in behavior. I also build open-source tools for biologists.</p>
+      <div class="hero-buttons">
+        <a href="research.html" class="btn btn-light">Research &amp; publications</a>
+        <a href="tools.html" class="btn btn-outline-light">Explore tools</a>
+        <a href="cv.html">View CV</a>
+      </div>
     </div>
+    <svg viewBox="0 0 420 330" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#88dbed">
+        <circle cx="210" cy="165" r="150" opacity=".35" stroke-dasharray="2 6"/>
+        <circle cx="210" cy="165" r="115" opacity=".18"/>
+        <path opacity=".65" d="M34 200 101 100 170 128 210 165 290 82 372 123 320 215 210 165 133 238 34 200 170 128 180 40 101 100 133 238 222 294 320 215 290 82 180 40 210 165 222 294 M372 123 210 165 101 100 M133 238 320 215 396 260"/>
+      </g>
+      <g fill="#89dcee">
+        <circle cx="34" cy="200" r="5"/><circle cx="101" cy="100" r="12"/>
+        <circle cx="180" cy="40" r="6"/><circle cx="170" cy="128" r="7"/>
+        <circle cx="320" cy="215" r="14"/><circle cx="222" cy="294" r="6"/>
+        <circle cx="372" cy="123" r="8"/><circle cx="396" cy="260" r="4"/>
+      </g>
+      <g fill="#ffcc80">
+        <circle cx="290" cy="82" r="10"/><circle cx="133" cy="238" r="9"/>
+        <circle cx="210" cy="165" r="32" opacity=".15"/>
+        <circle cx="210" cy="165" r="17"/>
+      </g>
+    </svg>
   </div>
 </header>
 
 <main class="container my-4" id="main">
-
-    <section class="mb-5 mt-2">
-      <div class="intro">
-        <p class="lead-text">Computational biologist working across neurodevelopment, immuno-oncology, and drug discovery. This site collects the tools, research, and open-source projects behind that work.</p>
-        <p>The work centers on integrating transcriptomics, metabolomics, and genomics data to understand disease mechanisms and evaluate treatment options. Recent projects are in pediatric neurodevelopment.</p>
-        <p class="focus-line"><strong>Methods:</strong> multi-omics integration, NGS &amp; variant analysis, machine learning, and systems-biology modeling.</p>
-      </div>
-    </section>
-
     <!-- Featured Tools -->
     <section class="mb-5">
       <h2>Tools you can use</h2>
-      <p class="section-intro">Free, open-source, browser-based tools for computational biology. No install, no sign-up, and no data leaves your machine.</p>
+      <p class="section-intro">Check drug interactions, analyze gene sets, or explore drug targets. All three tools run in your browser without installation or sign-up.</p>
       <div class="tool-grid">
 
         <article class="tool-card">
@@ -246,8 +276,8 @@
           <p class="tool-desc">Educational drug-interaction reference that checks what each drug's FDA label says about another. Fully client-side.</p>
           <p class="tool-meta">openFDA &middot; RxNorm</p>
           <div class="tool-actions">
-            <a class="tool-link" href="https://robinsonvidva.com/DrugInteract/" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            <a class="tool-link muted" href="https://github.com/robinson-vidva/DrugInteract" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
+            <a class="tool-link" aria-label="Open DrugInteract" href="https://robinsonvidva.com/DrugInteract/" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <a class="tool-link muted" aria-label="Code for DrugInteract on GitHub" href="https://github.com/robinson-vidva/DrugInteract" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
           </div>
         </article>
 
@@ -256,8 +286,8 @@
           <p class="tool-desc">Gene-set over-representation analysis for human and mouse that runs entirely in the browser. GO, Hallmark, Reactome.</p>
           <p class="tool-meta">GO &middot; Reactome &middot; Hallmark</p>
           <div class="tool-actions">
-            <a class="tool-link" href="https://robinsonvidva.com/enrichlite/" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            <a class="tool-link muted" href="https://github.com/robinson-vidva/enrichlite" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
+            <a class="tool-link" aria-label="Open enrichlite" href="https://robinsonvidva.com/enrichlite/" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <a class="tool-link muted" aria-label="Code for enrichlite on GitHub" href="https://github.com/robinson-vidva/enrichlite" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
           </div>
         </article>
 
@@ -266,8 +296,8 @@
           <p class="tool-desc">Drug-target exploration and repurposing-hypothesis tool built on Open Targets and openFDA.</p>
           <p class="tool-meta">Open Targets &middot; openFDA</p>
           <div class="tool-actions">
-            <a class="tool-link" href="https://drugtargets.robinsonvidva.com" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            <a class="tool-link muted" href="https://github.com/robinson-vidva/drugtargets" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
+            <a class="tool-link" aria-label="Open drugtargets" href="https://drugtargets.robinsonvidva.com" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <a class="tool-link muted" aria-label="Code for drugtargets on GitHub" href="https://github.com/robinson-vidva/drugtargets" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
           </div>
         </article>
 
@@ -280,6 +310,7 @@
     <!-- Selected Work -->
     <section class="mb-5">
       <h2>Selected work</h2>
+      <p class="section-intro">Across neuroscience, immuno-oncology, and drug discovery, I combine multi-omics data, variant analysis, machine learning, and systems biology models to study disease mechanisms.</p>
       <div class="row g-4">
         <div class="col-md-6">
           <div class="highlight-item">
