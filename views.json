@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T12:11:42Z",
-  "totalViews": 3315,
+  "lastUpdated": "2026-12-25T11:58:42Z",
+  "totalViews": 3318,
   "pages": {
     "/research.html": 355,
     "/cv.html": 320,
@@ -10,7 +10,7 @@
     "/articles/drug-repositioning-computational-approaches.html": 106,
     "/resume.html": 82,
     "/certifications.html": 74,
-    "/articles/gene-set-over-representation-analysis.html": 70,
+    "/articles/gene-set-over-representation-analysis.html": 71,
     "/contact.html": 70,
     "/articles/myvivarium-lab-animal-management.html": 65,
     "/terms.html": 21,
@@ -20,6 +20,7 @@
     "/contact": 2,
     "/cv": 2,
     "/kineneo-demo/index.html": 2,
+    "/publications.html": 2,
     "/kineneo-demo/contact.html": 1,
     "/kineneo-demo/research.html": 1,
     "/kineneo-demo/terms.html": 1,
@@ -27,8 +28,7 @@
     "/neokibe": 1,
     "/pathsim": 1,
     "/pathsim/": 1,
-    "/publications.html": 1,
-    "/": 1596,
-    "/index.html": 1596
+    "/": 1597,
+    "/index.html": 1597
   }
 }
