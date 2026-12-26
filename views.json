@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-25T11:58:42Z",
-  "totalViews": 3318,
+  "lastUpdated": "2026-12-26T11:29:57Z",
+  "totalViews": 3323,
   "pages": {
     "/research.html": 355,
     "/cv.html": 320,
     "/articles.html": 225,
-    "/tools.html": 154,
+    "/tools.html": 156,
     "/projects.html": 133,
     "/articles/drug-repositioning-computational-approaches.html": 106,
     "/resume.html": 82,
@@ -14,13 +14,14 @@
     "/contact.html": 70,
     "/articles/myvivarium-lab-animal-management.html": 65,
     "/terms.html": 21,
-    "/articles/digital-twin-leukemia-patient.html": 17,
+    "/articles/digital-twin-leukemia-patient.html": 18,
     "/kineneo-demo/": 8,
     "/tools": 5,
     "/contact": 2,
     "/cv": 2,
     "/kineneo-demo/index.html": 2,
     "/publications.html": 2,
+    "/abstracts.html": 1,
     "/kineneo-demo/contact.html": 1,
     "/kineneo-demo/research.html": 1,
     "/kineneo-demo/terms.html": 1,
@@ -28,7 +29,7 @@
     "/neokibe": 1,
     "/pathsim": 1,
     "/pathsim/": 1,
-    "/": 1597,
-    "/index.html": 1597
+    "/": 1598,
+    "/index.html": 1598
   }
 }
