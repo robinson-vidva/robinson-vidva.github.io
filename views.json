@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-27T11:38:32Z",
-  "totalViews": 3326,
+  "lastUpdated": "2026-12-28T13:58:14Z",
+  "totalViews": 3336,
   "pages": {
     "/research.html": 355,
     "/cv.html": 320,
     "/articles.html": 225,
     "/tools.html": 156,
-    "/projects.html": 133,
+    "/projects.html": 134,
     "/articles/drug-repositioning-computational-approaches.html": 106,
     "/resume.html": 82,
     "/certifications.html": 74,
@@ -29,7 +29,7 @@
     "/neokibe": 1,
     "/pathsim": 1,
     "/pathsim/": 1,
-    "/": 1601,
-    "/index.html": 1601
+    "/": 1610,
+    "/index.html": 1610
   }
 }
