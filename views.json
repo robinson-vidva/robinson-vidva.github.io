@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T13:58:14Z",
-  "totalViews": 3336,
+  "lastUpdated": "2026-12-29T13:21:51Z",
+  "totalViews": 3341,
   "pages": {
     "/research.html": 355,
     "/cv.html": 320,
@@ -10,7 +10,7 @@
     "/articles/drug-repositioning-computational-approaches.html": 106,
     "/resume.html": 82,
     "/certifications.html": 74,
-    "/articles/gene-set-over-representation-analysis.html": 71,
+    "/articles/gene-set-over-representation-analysis.html": 72,
     "/contact.html": 70,
     "/articles/myvivarium-lab-animal-management.html": 65,
     "/terms.html": 21,
@@ -29,7 +29,7 @@
     "/neokibe": 1,
     "/pathsim": 1,
     "/pathsim/": 1,
-    "/": 1610,
-    "/index.html": 1610
+    "/": 1614,
+    "/index.html": 1614
   }
 }
