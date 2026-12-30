@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-29T13:21:51Z",
-  "totalViews": 3341,
+  "lastUpdated": "2026-12-30T12:36:57Z",
+  "totalViews": 3354,
   "pages": {
     "/research.html": 355,
     "/cv.html": 320,
-    "/articles.html": 225,
-    "/tools.html": 156,
+    "/articles.html": 226,
+    "/tools.html": 157,
     "/projects.html": 134,
     "/articles/drug-repositioning-computational-approaches.html": 106,
     "/resume.html": 82,
     "/certifications.html": 74,
     "/articles/gene-set-over-representation-analysis.html": 72,
-    "/contact.html": 70,
+    "/contact.html": 71,
     "/articles/myvivarium-lab-animal-management.html": 65,
     "/terms.html": 21,
     "/articles/digital-twin-leukemia-patient.html": 18,
@@ -29,7 +29,7 @@
     "/neokibe": 1,
     "/pathsim": 1,
     "/pathsim/": 1,
-    "/": 1614,
-    "/index.html": 1614
+    "/": 1624,
+    "/index.html": 1624
   }
 }
