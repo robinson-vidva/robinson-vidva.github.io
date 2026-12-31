@@ -1,10 +1,23 @@
 /*!
  * enhance.js for robinsonvidva.com
- * Fills in page view counts from views.json (updated daily from GA).
+ * Fills in page view counts from views.json (updated daily from GA)
+ * and keeps the copyright year current.
  * Without JS the page renders exactly as before.
  */
 (function () {
   'use strict';
+
+  function setupYear() {
+    var year = new Date().getFullYear();
+    Array.prototype.forEach.call(document.querySelectorAll('.current-year'), function (el) {
+      if (year > Number(el.textContent)) el.textContent = year;
+    });
+  }
+
+  function setup() {
+    setupYear();
+    setupViews();
+  }
 
   function setupViews() {
     var els = document.querySelectorAll('.page-views, .view-count');
@@ -26,8 +39,8 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', setupViews);
+    document.addEventListener('DOMContentLoaded', setup);
   } else {
-    setupViews();
+    setup();
   }
 })();

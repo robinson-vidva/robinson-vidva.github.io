@@ -585,6 +585,9 @@ body > main { flex: 1 0 auto; width: 100%; }
   .record th, .record td, .record tr:last-child th, .record tr:last-child td { border: 0; padding: 0; text-align: left; }
   .record td { font-family: var(--display); font-size: 1.7rem; line-height: 1.1; }
   .record th { font-size: 0.95rem; line-height: 1.25; }
+  /* Home: the two band buttons share one row */
+  .page-home header .hero-buttons { flex-wrap: nowrap; gap: 0.6rem; }
+  .page-home header .hero-buttons .btn { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 1.05rem; padding: 0.8rem 0.4rem; }
   /* CV: section links stay available as a compact row */
   .cv-rail-nav { display: flex; flex-direction: row; flex-wrap: wrap; gap: 0 1.25rem; }
   .cv-rail-nav a { padding: 0.65rem 0; }
