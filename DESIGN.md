@@ -58,6 +58,22 @@ typography:
     fontFamily: "'Barlow Semi Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
     fontSize: "1.25rem"
     fontWeight: 500
+  display-home:
+    fontFamily: "'Barlow Semi Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    fontSize: "clamp(2.9rem, 8vw, 6rem)"
+    fontWeight: 600
+  display-article:
+    fontFamily: "'Barlow Semi Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    fontSize: "clamp(2.3rem, 5vw, 3.6rem)"
+    fontWeight: 600
+  title-large:
+    fontFamily: "'Barlow Semi Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    fontSize: "1.75rem"
+    fontWeight: 600
+  ui:
+    fontFamily: "'Barlow Semi Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 600
 rounded:
   none: "0"
 spacing:
@@ -207,14 +223,16 @@ Both typefaces are self-hosted from `fonts/`. The condensed face gives titles an
 
 ### Hierarchy
 - **Display** (600, clamp(2.9rem, 7vw, 5.5rem), line-height 0.98, tracking -0.01em): the page name in the navy band. The home page goes up to 6rem; article titles use clamp(2.3rem, 5vw, 3.6rem).
-- **Headline** (600, 1.9rem, 1.7rem on phones, line-height 1.15): section headings, which sit in the left label column on wide screens.
-- **Title** (600, 1.45rem to 1.75rem): entry names inside a section, such as a project, a job, a tool (1.6rem) or an article in the index (1.75rem).
-- **Lead** (400, 1.45rem, line-height 1.45, up to 56 characters wide): the opening paragraph of a page. The line under the page name in the band uses clamp(1.25rem, 2.2vw, 1.55rem).
+- **Headline** (600, 1.9rem, 1.75rem on phones, line-height 1.15): section headings, which sit in the left label column on wide screens.
+- **Title** (600, 1.45rem): entry names inside a section, such as a project, a job or a tool. Articles in the index use the large title (1.75rem).
+- **Lead** (400, 1.45rem, line-height 1.45, up to 56 characters wide): the opening paragraph of a page. The line under the page name in the band uses clamp(1.25rem, 2.2vw, 1.45rem).
 - **Body** (400, 1.1875rem = 19px on desktop, 1.125rem = 18px below 768px, line-height 1.6, up to 70 characters wide): all reading text. Article pages read slightly larger (1.25rem, line-height 1.7).
 - **Small** (400, 1rem): dates, tool sources, form hints, captions, the footer. Nothing on the site is set smaller than 1rem.
-- **Label** (600, 1rem, tracking 0.01em, sentence case): tags. The same condensed face at 1.05rem to 1.25rem is used for buttons, navigation, form labels and periods on timeline rows.
+- **Label** (600, 1rem, tracking 0.01em, sentence case): tags. The same condensed face at 1.125rem is used for buttons, form labels and periods on timeline rows, and at 1.25rem for navigation.
 
 ### Named Rules
+**The One Scale Rule.** Sizes come from the `--fs-*` variables in `style.css`: 1, 1.125, 1.1875 (body), 1.25, 1.45, 1.75 and 1.9rem, plus the display sizes. Don't add a size in between.
+
 **The Two Faces Rule.** Barlow Semi Condensed is for anything you scan (titles, labels, buttons, navigation). Hanken Grotesk is for anything you read. Neither does the other's job.
 
 **The 16px Floor Rule.** No text is smaller than 1rem. Secondary information is made quieter with Soft Ink, not with a smaller size.
@@ -228,7 +246,7 @@ The page is a single column up to 80rem wide with a side margin of clamp(1.25rem
 - **Band.** Full width, navy, left-aligned, with clamp(2.5rem, 6vw, 4.5rem) of space above and below. On most pages it is two columns: the page name and one line on the left, and a short note (or, on the home page, the record table) on the right in a column 18rem to 27rem wide. Article pages use a single 48rem column.
 - **Sections.** Each section on the sheet starts with a 2px ink line. At 992px and wider the section heading sits in a 15rem column on the left and the content in the remaining space, with a 3rem gap. Below 992px the heading stacks above the content. Sections are 4rem apart (3rem on phones).
 - **Rows.** Lists inside a section (papers, projects, jobs, contact methods, articles) are rows separated by a 1px line, with about 1rem of space above and below. The first row sits directly under the section line with no line of its own. Paper rows leave a 9.5rem left column for the tag, so the tag sits beside the title; on phones the tag moves above it.
-- **Tool entries.** A grid of columns at least 20rem wide, 2.25rem by 2.5rem apart, each entry opened by a 1px line.
+- **Tool entries.** A grid of columns at least 20rem wide, 2.25rem by 2.5rem apart, each entry opened by a 1px line. On the home page the tools, selected work and engineering entries are full-width ruled rows instead: name on the left (15rem), text beside it, links at the right end.
 - **CV.** A side rail (title, record counts, download buttons, links, section list) that stays in view while the main column scrolls, and never grows taller than the window.
 - **Breakpoints.** 992px: two-column layouts become one column and the navigation collapses. 768px: body text drops to 18px, tags move above titles, grids become one column.
 - **Print.** The CV and articles print in black on white with the navigation, buttons and footer removed.
@@ -241,9 +259,6 @@ The page is a single column up to 80rem wide with a side margin of clamp(1.25rem
 ## Elevation & Depth
 
 The site is flat. Structure comes from lines and from the contrast between the navy band and the white sheet, never from shadows or layered surfaces.
-
-### Shadow Vocabulary
-- **Floating notice** (`box-shadow: 0 10px 30px rgba(6, 42, 79, 0.22)`): the cookie notice only, because it sits on top of the page in a corner. It also has a 2px ink border.
 
 ### Named Rules
 **The Flat Sheet Rule.** Content on the sheet has no shadow. If something needs separating, give it a line.
@@ -269,10 +284,10 @@ A white bar with a 1px rule beneath it, the logo at 3.6rem tall on the left and 
 The signature component. Navy (#083868) field, white page name at display size, one line beneath it in Band Soft. The right-hand column holds a short note in Band Soft with white links, or on the home page the record table. The band may carry up to two buttons.
 
 ### Record Table
-A two-column table on the home band: the label on the left in Band Soft at regular weight, the figure on the right in white at 600, 1.2rem, with a faint 1px line above each row and below the last. The CV rail repeats the same counts as ruled rows on white.
+A two-column table on the home band: the label on the left in Band Soft at regular weight, the figure on the right in white at 600, 1.1875rem, with a faint 1px line above each row and below the last. The CV rail repeats the same counts as ruled rows on white.
 
 ### Buttons
-Square, condensed face at 600 and 1.15rem, 2px border, padding 0.7rem by 1.3rem (small: 1.05rem, 0.5rem by 0.95rem). Colours change over 0.15s on hover; nothing else moves.
+Square, condensed face at 600 and 1.125rem, 2px border, padding 0.7rem by 1.3rem (small: the same text size, 0.5rem by 0.95rem). Colours change over 0.15s on hover; nothing else moves.
 - **Primary:** navy fill, white text; hover Deep Navy.
 - **Outline:** white fill, navy border and text; hover Pale Sky fill.
 - **On the band:** sky fill with Deep Navy text (hover white), and a white-outlined version (hover white fill).
@@ -286,13 +301,13 @@ Small square labels in the condensed face (600, 1rem), padding 0.22rem by 0.55re
 Topic and skill words: Tint fill, 1px rule border, ink text at 1rem, padding 0.2rem by 0.6rem. Not clickable.
 
 ### Rows
-Paper rows, timeline rows (projects, jobs, education), contact methods and article entries are all the same idea: a 1px Strong Rule above, about 1rem to 1.5rem of padding, the title in 600 weight, supporting text in Soft Ink. On timeline rows the period sits under the title in the condensed face, navy, at 1.15rem. The owner's name in an author list has a Pale Sky highlight.
+Paper rows, timeline rows (projects, jobs, education), contact methods and article entries are all the same idea: a 1px Strong Rule above, about 1rem to 1.5rem of padding, the title in 600 weight, supporting text in Soft Ink. On timeline rows the period sits under the title in the condensed face, navy, at 1.125rem. The owner's name in an author list has a Pale Sky highlight.
 
 ### Tool Entry
-A 1px Strong Rule above, the tool name in the condensed face at 1.6rem, a description, a small Soft Ink line naming the data sources, then a light rule and two text links ("Open", "Code").
+A 1px Strong Rule above, the tool name in the condensed face at 1.45rem, a description, a small Soft Ink line naming the data sources, then a light rule and two text links ("Open", "Code").
 
 ### Inputs
-White, 2px Strong Rule border, square, 1.1rem text, padding 0.6rem by 0.8rem. Focus: navy border with a 3px sky outline. A field that failed validation gets an Error Red border. Labels are in the condensed face at 600.
+White, 2px Strong Rule border, square, 1.125rem text, padding 0.6rem by 0.8rem. Focus: navy border with a 3px sky outline. A field that failed validation gets an Error Red border. Labels are in the condensed face at 600.
 
 ### Links
 Navy-blue text with a 1px underline. On hover the text darkens and the underline becomes a 3px sky line. Links on the band and in the footer are white.

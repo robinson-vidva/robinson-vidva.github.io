@@ -37,7 +37,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="vendor/bootstrap-5.3.8.min.css" rel="stylesheet">
   <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=52" rel="stylesheet">
+  <link href="style.css?v=54" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -259,7 +259,6 @@
           <span class="badge badge-publication">Article &middot; Sep 2026</span>
           <strong><a href="articles/gene-set-over-representation-analysis.html">Over-representation analysis: what the numbers mean.</a></strong>
           <span class="text-muted">A plain guide to gene-set enrichment tests, and how to run one in the browser.</span>
-          <a href="articles/gene-set-over-representation-analysis.html" class="ms-1">Read &rarr;</a>
         </div>
         <div class="latest-links mt-3">
           <a href="articles.html">All articles</a>
@@ -271,7 +270,7 @@
     <section class="mb-5">
       <h2>Tools you can use</h2>
       <p class="section-intro">Free, open-source, browser-based tools for computational biology. No install, no sign-up, and no data leaves your machine.</p>
-      <div class="tool-grid">
+      <div class="tool-grid tool-rows">
 
         <article class="tool-card">
           <div class="tool-card-head"><span class="tool-name">DrugInteract</span></div>
@@ -322,30 +321,22 @@
     <!-- Selected Work -->
     <section class="mb-5">
       <h2>Selected work</h2>
-      <div class="row g-4">
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Neurodevelopmental data analysis</h3>
-            <p>Multi-omics analysis of preterm-birth effects on brain development, with behavioral phenotyping in mouse models using DeepLabCut and B-SOiD.</p>
-          </div>
+      <div class="fact-rows">
+        <div class="fact-row">
+          <h3>Neurodevelopmental data analysis</h3>
+          <p>Multi-omics analysis of preterm-birth effects on brain development, with behavioral phenotyping in mouse models using DeepLabCut and B-SOiD.</p>
         </div>
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Immuno-oncology &amp; precision medicine</h3>
-            <p>Patient-specific drug-response models built from cancer genomic data, trained and benchmarked on more than 500 cancer cell lines, plus multi-cell models of tumor and immune signaling.</p>
-          </div>
+        <div class="fact-row">
+          <h3>Immuno-oncology &amp; precision medicine</h3>
+          <p>Patient-specific drug-response models built from cancer genomic data, trained and benchmarked on more than 500 cancer cell lines, plus multi-cell models of tumor and immune signaling.</p>
         </div>
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Predictive disease modeling</h3>
-            <p>Pathway models for autoimmune disease and cancer, checked against mouse, cell-line, and patient data. The work led to two patented drug combinations (three grants, US and European) and three published applications.</p>
-          </div>
+        <div class="fact-row">
+          <h3>Predictive disease modeling</h3>
+          <p>Pathway models for autoimmune disease and cancer, checked against mouse, cell-line, and patient data. The work led to two patented drug combinations (three grants, US and European) and three published applications.</p>
         </div>
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Open-source scientific tools</h3>
-            <p>MyVivarium, an open-source platform for managing research animal colonies (first author, CSBJ 2025), plus the browser-based tools above.</p>
-          </div>
+        <div class="fact-row">
+          <h3>Open-source scientific tools</h3>
+          <p>MyVivarium, an open-source platform for managing research animal colonies (first author, CSBJ 2025), plus the browser-based tools above.</p>
         </div>
       </div>
       <div class="latest-links mt-3">
@@ -358,30 +349,22 @@
     <section class="mb-5">
       <h2>Computing &amp; engineering</h2>
       <p class="section-intro">The software, infrastructure, and AI work behind the biology.</p>
-      <div class="row g-4">
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Research software &amp; web apps</h3>
-            <p>Web applications and databases for labs, from design to daily use. MyVivarium runs at three laboratories, and the browser tools above keep data on the user's own machine.</p>
-          </div>
+      <div class="fact-rows">
+        <div class="fact-row">
+          <h3>Research software &amp; web apps</h3>
+          <p>Web applications and databases for labs, from design to daily use. MyVivarium runs at three laboratories, and the browser tools above keep data on the user's own machine.</p>
         </div>
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Cloud &amp; infrastructure</h3>
-            <p>Cloud architecture and deployment for research software and data pipelines, using AWS, Docker, and CI/CD, so that analyses can be repeated and tools stay online.</p>
-          </div>
+        <div class="fact-row">
+          <h3>Cloud &amp; infrastructure</h3>
+          <p>Cloud architecture and deployment for research software and data pipelines, using AWS, Docker, and CI/CD, so that analyses can be repeated and tools stay online.</p>
         </div>
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>Machine learning &amp; AI models</h3>
-            <p>Building and training models on biological data, from drug response in cancer to movement and motor coordination in neurodevelopment, with TensorFlow and PyTorch.</p>
-          </div>
+        <div class="fact-row">
+          <h3>Machine learning &amp; AI models</h3>
+          <p>Building and training models on biological data, from drug response in cancer to movement and motor coordination in neurodevelopment, with TensorFlow and PyTorch.</p>
         </div>
-        <div class="col-md-6">
-          <div class="highlight-item">
-            <h3>AI benchmarking</h3>
-            <p>Testing how well models perform before anyone relies on them: comparing methods on the same data and checking predictions against experiments. A growing part of the current work.</p>
-          </div>
+        <div class="fact-row">
+          <h3>AI benchmarking</h3>
+          <p>Testing how well models perform before anyone relies on them: comparing methods on the same data and checking predictions against experiments. A growing part of the current work.</p>
         </div>
       </div>
     </section>
