@@ -37,9 +37,9 @@ Personal site for Robinson Vidva — computational biologist with 16+ years in s
 ## Tech Stack
 
 - HTML5, CSS3, vanilla JavaScript (no build step)
-- [Bootstrap 5.3](https://getbootstrap.com/) (jsDelivr, pinned with SRI)
-- [Source Serif 4](https://github.com/adobe-fonts/source-serif) (self-hosted woff2 in `fonts/`)
-- [Font Awesome 6](https://fontawesome.com/) (cdnjs, pinned with SRI)
+- [Bootstrap 5.3](https://getbootstrap.com/) (stylesheet self-hosted in `vendor/`; script from jsDelivr, pinned with SRI)
+- [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) and [Barlow Semi Condensed](https://github.com/jpt/barlow) (self-hosted woff2 in `fonts/`)
+- [Font Awesome 6](https://fontawesome.com/) (12 icons, self-hosted subset in `fonts/`)
 - [Formspree](https://formspree.io/) (contact form) + [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) (bot protection)
 - GitHub Pages with custom domain
 - Google Analytics (gtag.js); per-page view counts written to `views.json` by a GitHub Action
@@ -62,7 +62,7 @@ Personal site for Robinson Vidva — computational biologist with 16+ years in s
 │   ├── drug-repositioning-computational-approaches.html
 │   ├── gene-set-over-representation-analysis.html
 │   └── myvivarium-lab-animal-management.html
-├── fonts/                  # Source Serif 4 woff2 (latin, latin-ext; upright, italic)
+├── fonts/                  # Hanken Grotesk and Barlow Semi Condensed woff2 (latin, latin-ext)
 ├── scripts/
 │   ├── enhance.js          # Page view counts from views.json
 │   └── fetch_ga_views.py   # GA → views.json (run by GitHub Action)

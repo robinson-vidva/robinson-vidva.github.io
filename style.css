@@ -103,6 +103,28 @@
 }
 
 
+/* ---------- Icons: the 12 Font Awesome Free 6.7.2 glyphs in use (fonts: SIL OFL 1.1, icons: CC BY 4.0, fontawesome.com) ---------- */
+@font-face { font-family: "Font Awesome 6 Free"; font-style: normal; font-weight: 900; font-display: block; src: url("fonts/icons-solid.woff2") format("woff2"); }
+@font-face { font-family: "Font Awesome 6 Brands"; font-style: normal; font-weight: 400; font-display: block; src: url("fonts/icons-brand.woff2") format("woff2"); }
+.fas, .fab { -moz-osx-font-smoothing: grayscale; -webkit-font-smoothing: antialiased; display: inline-block; font-style: normal; font-variant: normal; line-height: 1; text-rendering: auto; }
+.fas { font-family: "Font Awesome 6 Free"; font-weight: 900; }
+.fab { font-family: "Font Awesome 6 Brands"; font-weight: 400; }
+.fas::before, .fab::before { content: var(--fa); }
+.fa-2x { font-size: 2em; }
+.fa-xs { font-size: 0.75em; line-height: 0.08333em; vertical-align: 0.125em; }
+.fa-arrow-up-right-from-square { --fa: "\f08e"; }
+.fa-book-open { --fa: "\f518"; }
+.fa-check { --fa: "\f00c"; }
+.fa-chevron-down { --fa: "\f078"; }
+.fa-copy { --fa: "\f0c5"; }
+.fa-external-link-alt { --fa: "\f35d"; }
+.fa-github { --fa: "\f09b"; }
+.fa-google-scholar { --fa: "\e63b"; }
+.fa-linkedin { --fa: "\f08c"; }
+.fa-orcid { --fa: "\f8d2"; }
+.fa-researchgate { --fa: "\f4f8"; }
+.fa-x-twitter { --fa: "\e61b"; }
+
 /* ---------- Tokens: every colour is the logo's navy or sky, or a shade of one ---------- */
 :root {
   --ink: #0b2038;
