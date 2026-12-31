@@ -573,3 +573,26 @@ body > main { flex: 1 0 auto; width: 100%; }
   .cv-rail-links { flex-direction: row; flex-wrap: wrap; gap: 0.3rem 1.1rem; }
   .cv-rail-nav { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem; }
 }
+
+/* ---------- Phones: put the hooks first ---------- */
+.phone-note { color: var(--ink-soft); margin: 1.5rem 0 0; }
+@media (max-width: 767.98px) {
+  /* Home: latest papers before the introduction; record as a three-by-two grid */
+  .home-lead .home-latest { order: -1; }
+  .record, .record tbody { display: block; }
+  .record tbody { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1rem; }
+  .record tr { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 0.65rem 0; border-top: 1px solid rgba(207, 226, 243, 0.4); }
+  .record th, .record td, .record tr:last-child th, .record tr:last-child td { border: 0; padding: 0; text-align: left; }
+  .record td { font-family: var(--display); font-size: 1.7rem; line-height: 1.1; }
+  .record th { font-size: 0.95rem; line-height: 1.25; }
+  /* CV: section links stay available as a compact row */
+  .cv-rail-nav { display: flex; flex-direction: row; flex-wrap: wrap; gap: 0 1.25rem; }
+  .cv-rail-nav a { padding: 0.65rem 0; }
+  /* Comfortable tap areas */
+  .tool-link, .latest-links a, .project-links a, .cv-rail-links a, .curriculum-toggle { display: inline-block; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+  .tool-actions { padding-top: 0.15rem; }
+  .recent-pub > a { display: inline-block; min-width: 2.75rem; padding: 0.6rem 0.75rem 0.6rem 0.25rem; margin-left: 0 !important; }
+  /* Articles: opening paragraph one size down */
+  .article-page article p.lead { font-size: 1.2rem; line-height: 1.55; }
+  .article-page header .lead { font-size: 1.2rem; }
+}
