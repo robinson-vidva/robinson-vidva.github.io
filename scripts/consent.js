@@ -22,7 +22,7 @@
       try {
         var entry = JSON.parse(cached);
         if (entry && Date.now() - entry.ts < REGION_TTL) {
-          return callback(CONSENT_REGIONS.indexOf(entry.loc) !== -1);
+          return callback(entry.loc === 'XX' || CONSENT_REGIONS.indexOf(entry.loc) !== -1);
         }
       } catch (e) {}
     }
