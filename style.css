@@ -321,7 +321,6 @@ main.container > section:has(> h2) { border-top: 2px solid var(--ink); padding-t
 }
 .lead-text { font-size: var(--fs-title); line-height: 1.45; color: var(--ink); max-width: 56ch; }
 .section-intro { color: var(--ink-soft); }
-.focus-line { border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 1.4rem; }
 
 /* ---------- Labels and tags ---------- */
 .badge, .badge-publication, .badge-presentation, .badge-patent, .badge-preprint, .tag-secondary, .tool-status {

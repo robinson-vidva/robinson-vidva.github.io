@@ -37,7 +37,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="vendor/bootstrap-5.3.8.min.css" rel="stylesheet">
   <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=54" rel="stylesheet">
+  <link href="style.css?v=55" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -213,7 +213,7 @@
     <h1 class="display-4">Curriculum Vitae</h1>
     <p class="lead">Experience, education, skills &amp; certifications</p>
     <div class="mt-3 hero-buttons">
-      <a href="documents/Robinson_Vidva_CV.pdf?v=20261231-1112" target="_blank" rel="noopener" class="btn btn-light text-dark">
+      <a href="documents/Robinson_Vidva_CV.pdf?v=20261231-1330" target="_blank" rel="noopener" class="btn btn-light text-dark">
         Open CV (PDF)
       </a>
     </div>
@@ -233,7 +233,7 @@
         <div><b>7</b><span>h-index</span></div>
       </div>
       <p class="record-source">Citations and h-index: <a href="https://scholar.google.com/citations?user=xSxXsdAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>, December 2026</p>
-      <a href="documents/Robinson_Vidva_CV.pdf?v=20261231-1112" target="_blank" rel="noopener" class="btn btn-primary cv-rail-dl">
+      <a href="documents/Robinson_Vidva_CV.pdf?v=20261231-1330" target="_blank" rel="noopener" class="btn btn-primary cv-rail-dl">
         Download CV (PDF)
       </a>
       <a href="documents/Robinson_Vidva_Resume.pdf?v=20261231-1112" target="_blank" rel="noopener" class="btn btn-outline-primary cv-rail-dl">
@@ -278,7 +278,7 @@
         <div class="collapse show" id="job-digirobi-2026">
           <ul>
             <li>Independent computational biology consultancy for academic and commercial clients in bioinformatics, biostatistics, and research software.</li>
-            <li>Leading development of MyVivarium v2, the next generation of the lab-animal colony-management platform, now deployed at the University of Dayton.</li>
+            <li>Leading development of MyVivarium v2, the next generation of the lab-animal colony-management platform, in staged deployment at the University of Dayton (<a href="https://demo2.myvivarium.online/" target="_blank" rel="noopener">live demo <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>).</li>
             <li>Building four open-source research tools: drugtargets (drug-target exploration and repurposing on Open Targets and openFDA), enrichlite (browser-based gene-set enrichment), DrugInteract (drug-interaction reference), and neokine (pose and movement analysis with MediaPipe).</li>
           </ul>
         </div>
@@ -311,7 +311,7 @@
         <p class="job-meta">Jul 2022 - Feb 2025 &middot; Bayonne, NJ</p>
         <div class="collapse" id="job-transition">
           <ul>
-            <li>Relocated from India to the United States on a dependent visa while awaiting work authorization; completed an accelerated M.S. in Data Analytics (Western Governors University, 2025) in a single term and the Imperial College London immunology course series (2023).</li>
+            <li>Relocated from India to the United States; completed an accelerated M.S. in Data Analytics (Western Governors University, 2025) in a single term and the Imperial College London immunology course series (2023).</li>
             <li>Self-study in software engineering: full-stack web development, Linux server administration, and cloud deployment.</li>
           </ul>
         </div>
@@ -622,6 +622,7 @@
       </ul>
     </div>
 
+    <div class="collapse" id="cert-courses">
     <div class="cert-group">
       <div class="cert-provider mb-3">
         <strong>Coursera</strong> | Individual Courses
@@ -669,6 +670,10 @@
         <li><a href="https://courses.edx.org/certificates/1e93ec3386a54ba0940d69e99739703a" target="_blank" rel="noopener"><strong>Demystifying Biomedical Big Data: A User's Guide</strong> <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a> <span class="cert-year">2020</span></li>
       </ul>
     </div>
+    </div>
+    <button class="curriculum-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#cert-courses" aria-expanded="false" aria-controls="cert-courses">
+      <i class="fas fa-chevron-down" aria-hidden="true"></i> <span>Show 16 individual courses</span>
+    </button>
   </section>
 
   <!-- Professional Memberships & Languages -->
@@ -739,7 +744,7 @@
         if (span.textContent.includes('program details')) {
           span.textContent = 'Hide program details & curriculum';
         } else {
-          span.textContent = 'Hide details';
+          span.textContent = span.textContent.includes('courses') ? 'Hide individual courses' : 'Hide details';
         }
       });
       collapseEl.addEventListener('hidden.bs.collapse', function() {
@@ -747,7 +752,7 @@
         if (span.textContent.includes('program details')) {
           span.textContent = 'View program details & curriculum';
         } else {
-          span.textContent = 'Show details';
+          span.textContent = span.textContent.includes('courses') ? 'Show individual courses' : 'Show details';
         }
       });
     }
