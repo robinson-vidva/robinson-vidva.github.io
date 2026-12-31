@@ -334,28 +334,28 @@
         <p>Each patient is one point on a plot of predicted DIS against measured IC50. Two thresholds divide it. On the measured axis, an IC50 below 2.7 micromolar counts as sensitive. That value is the peak plasma concentration of JQ1. It therefore separates concentrations a patient could reach from those a patient could not. On the predicted axis, a DIS of 30 percent or more counts as a predicted responder.</p>
         <figure class="my-4 text-center">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" style="max-width:100%;height:auto" role="img" aria-label="Schematic of the four-quadrant plot: predicted disease inhibition score against measured IC50, with counts of 84 predicted and observed sensitive, 5 observed sensitive but predicted resistant, 2 predicted sensitive but observed resistant, and 9 predicted and observed resistant.">
-            <rect x="80" y="20" width="420" height="300" fill="#ffffff" stroke="#d6dee7"/>
+            <rect x="80" y="20" width="420" height="300" fill="#ffffff" stroke="#cbd9e6"/>
             <rect x="80" y="20" width="252" height="180" fill="#35c0ed" fill-opacity="0.18"/>
             <rect x="332" y="200" width="168" height="120" fill="#35c0ed" fill-opacity="0.18"/>
-            <rect x="80" y="200" width="252" height="120" fill="#b45309" fill-opacity="0.12"/>
-            <rect x="332" y="20" width="168" height="180" fill="#b45309" fill-opacity="0.12"/>
-            <line x1="332" y1="20" x2="332" y2="320" stroke="#55627a" stroke-width="1.5" stroke-dasharray="6 4"/>
-            <line x1="80" y1="200" x2="500" y2="200" stroke="#55627a" stroke-width="1.5" stroke-dasharray="6 4"/>
-            <g font-family="Source Serif 4, Georgia, serif" fill="#17233a" text-anchor="middle">
-              <text x="206" y="90" font-size="30" font-weight="700">84</text>
+            <rect x="80" y="200" width="252" height="120" fill="#083868" fill-opacity="0.2"/>
+            <rect x="332" y="20" width="168" height="180" fill="#083868" fill-opacity="0.2"/>
+            <line x1="332" y1="20" x2="332" y2="320" stroke="#43546b" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <line x1="80" y1="200" x2="500" y2="200" stroke="#43546b" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <g font-family="Hanken Grotesk, Segoe UI, Arial, sans-serif" fill="#0b2038" text-anchor="middle">
+              <text x="206" y="90" font-size="32" font-weight="600" font-family="Barlow Semi Condensed, Arial Narrow, sans-serif">84</text>
               <text x="206" y="114" font-size="13">predicted sensitive</text>
               <text x="206" y="131" font-size="13">observed sensitive</text>
-              <text x="416" y="90" font-size="30" font-weight="700">2</text>
+              <text x="416" y="90" font-size="32" font-weight="600" font-family="Barlow Semi Condensed, Arial Narrow, sans-serif">2</text>
               <text x="416" y="114" font-size="13">predicted sensitive</text>
               <text x="416" y="131" font-size="13">observed resistant</text>
-              <text x="206" y="250" font-size="30" font-weight="700">5</text>
+              <text x="206" y="250" font-size="32" font-weight="600" font-family="Barlow Semi Condensed, Arial Narrow, sans-serif">5</text>
               <text x="206" y="274" font-size="13">predicted resistant</text>
               <text x="206" y="291" font-size="13">observed sensitive</text>
-              <text x="416" y="250" font-size="30" font-weight="700">9</text>
+              <text x="416" y="250" font-size="32" font-weight="600" font-family="Barlow Semi Condensed, Arial Narrow, sans-serif">9</text>
               <text x="416" y="274" font-size="13">predicted resistant</text>
               <text x="416" y="291" font-size="13">observed resistant</text>
             </g>
-            <g font-family="Source Serif 4, Georgia, serif" fill="#55627a" font-size="12">
+            <g font-family="Hanken Grotesk, Segoe UI, Arial, sans-serif" fill="#43546b" font-size="12">
               <text x="290" y="352" text-anchor="middle">measured ex vivo IC50 (log scale)</text>
               <text x="332" y="336" text-anchor="middle" font-size="11">2.7 &#181;M (JQ1 Cmax)</text>
               <text x="86" y="336" text-anchor="start" font-size="11">sensitive</text>
@@ -363,10 +363,10 @@
               <text transform="translate(28,170) rotate(-90)" text-anchor="middle">predicted disease inhibition score</text>
               <text x="74" y="204" text-anchor="end" font-size="11">30%</text>
             </g>
-            <g font-family="Source Serif 4, Georgia, serif" font-size="12" fill="#55627a">
+            <g font-family="Hanken Grotesk, Segoe UI, Arial, sans-serif" font-size="12" fill="#43546b">
               <rect x="130" y="380" width="14" height="14" fill="#35c0ed" fill-opacity="0.45" stroke="#35c0ed"/>
               <text x="152" y="392">prediction matched measurement (93 of 100)</text>
-              <rect x="410" y="380" width="14" height="14" fill="#b45309" fill-opacity="0.35" stroke="#b45309"/>
+              <rect x="410" y="380" width="14" height="14" fill="#083868" fill-opacity="0.45" stroke="#083868"/>
               <text x="432" y="392">mismatch (7 of 100)</text>
             </g>
           </svg>
