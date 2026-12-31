@@ -39,8 +39,8 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
-  <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=44" rel="stylesheet">
+  <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="style.css?v=47" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -91,10 +91,6 @@
         "name": "Robinson Vidva",
         "jobTitle": "Computational Biologist",
         "email": "hello@robinsonvidva.com",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Children's National Hospital"
-        },
         "knowsAbout": [
           "Computational biology",
           "Bioinformatics",
@@ -168,7 +164,7 @@
         "about": {
           "@id": "https://robinsonvidva.com/#person"
         },
-        "dateModified": "2026-12-01"
+        "dateModified": "2026-12-31"
       },
       {
         "@type": "BreadcrumbList",
@@ -210,28 +206,66 @@
   </div>
 </nav>
 <header class="bg-secondary text-white text-center py-5">
-  <div class="container">
-    <h1 class="display-4">Robinson Vidva</h1>
-    <p class="lead">Computational Biologist</p>
-    <p class="hero-tagline">Making sense of biological data</p>
-    <div class="mt-3 hero-buttons">
-      <a href="tools.html" class="btn btn-light text-dark me-2">
-        Explore the tools
-      </a>
-      <a href="research.html" class="btn btn-outline-light">
-        Research &amp; publications
-      </a>
+  <div class="container band-grid">
+    <div>
+      <h1 class="display-4">Robinson Vidva</h1>
+      <p class="lead">Computational Biologist</p>
+      <p class="hero-tagline">Making sense of biological data</p>
+      <div class="mt-3 hero-buttons">
+        <a href="tools.html" class="btn btn-light text-dark me-2">
+          Explore the tools
+        </a>
+        <a href="research.html" class="btn btn-outline-light">
+          Research &amp; publications
+        </a>
+      </div>
     </div>
+    <table class="record">
+      <caption class="visually-hidden">The record at a glance</caption>
+      <tbody>
+        <tr><th scope="row">Years</th><td>16+</td></tr>
+        <tr><th scope="row">Papers</th><td>9</td></tr>
+        <tr><th scope="row">Patents granted</th><td>3</td></tr>
+        <tr><th scope="row">Abstracts</th><td>14</td></tr>
+        <tr><th scope="row">Citations</th><td>165</td></tr>
+        <tr><th scope="row">h-index</th><td>7</td></tr>
+      </tbody>
+    </table>
   </div>
 </header>
 
 <main class="container my-4" id="main">
 
-    <section class="mb-5 mt-2">
+    <section class="mb-5 mt-2 home-lead">
       <div class="intro">
         <p class="lead-text">Computational biologist working across neurodevelopment, immuno-oncology, and drug discovery. This site collects the tools, research, and open-source projects behind that work.</p>
-        <p>The work centers on integrating transcriptomics, metabolomics, and genomics data to understand disease mechanisms and evaluate treatment options. Recent projects are in pediatric neurodevelopment.</p>
+        <p>The work centers on integrating transcriptomics, metabolomics, and genomics data to understand disease mechanisms and evaluate treatment options. The most recent research is in pediatric neurodevelopment, at Children's National Hospital in Washington, DC (2025 to 2026).</p>
+        <p>Current work is on open-source research tools and on writing about the methods behind them.</p>
         <p class="focus-line"><strong>Methods:</strong> multi-omics integration, NGS &amp; variant analysis, machine learning, and systems-biology modeling.</p>
+      </div>
+      <div class="home-latest">
+        <h2>Latest</h2>
+        <div class="recent-pub">
+          <span class="badge badge-publication">Paper &middot; Oct 2026</span>
+          <strong>Intrinsic Gestational Timing Governs Human Cerebellar Development After Preterm Birth.</strong>
+          <span class="text-muted">Sanidas, G., &hellip;, <span class="author-highlight">Vidva, R.</span>, &hellip;, Kratimenos, P. <em>Science</em>.</span>
+          <a href="https://doi.org/10.1126/science.aeb9095" target="_blank" rel="noopener" class="ms-1" aria-label="View publication"><i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>
+        </div>
+        <div class="recent-pub">
+          <span class="badge badge-publication">Paper &middot; Oct 2026</span>
+          <strong>Prematurity Insults Remodel Cerebellar Development and Behaviour.</strong>
+          <span class="text-muted">Sanidas, G., &hellip;, <span class="author-highlight">Vidva, R.</span>, &hellip;, Kratimenos, P. <em>Brain</em>.</span>
+          <a href="https://doi.org/10.1093/brain/awag363" target="_blank" rel="noopener" class="ms-1" aria-label="View publication"><i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>
+        </div>
+        <div class="recent-pub">
+          <span class="badge badge-publication">Article &middot; Sep 2026</span>
+          <strong>Over-representation analysis: what the numbers mean.</strong>
+          <span class="text-muted">A plain guide to gene-set enrichment tests, and how to run one in the browser.</span>
+          <a href="articles/gene-set-over-representation-analysis.html" class="ms-1">Read &rarr;</a>
+        </div>
+        <div class="latest-links mt-3">
+          <a href="articles.html">All articles</a>
+        </div>
       </div>
     </section>
 
@@ -268,6 +302,16 @@
           <div class="tool-actions">
             <a class="tool-link" href="https://drugtargets.robinsonvidva.com" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
             <a class="tool-link muted" href="https://github.com/robinson-vidva/drugtargets" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-card-head"><span class="tool-name">neokine</span></div>
+          <p class="tool-desc">Pose visualization with simple kinematics (joint angles, velocity, asymmetry) over an image, video, or webcam. Not a diagnostic tool.</p>
+          <p class="tool-meta">MediaPipe &middot; Kinematics</p>
+          <div class="tool-actions">
+            <a class="tool-link" href="https://robinsonvidva.com/neokine/" target="_blank" rel="noopener">Open <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <a class="tool-link muted" href="https://github.com/robinson-vidva/neokine" target="_blank" rel="noopener">Code <i class="fab fa-github" aria-hidden="true"></i></a>
           </div>
         </article>
 
@@ -312,31 +356,6 @@
       </div>
     </section>
 
-    <!-- Latest -->
-    <section class="mb-5">
-      <h2>Latest</h2>
-      <div class="recent-pub">
-        <span class="badge badge-publication">Paper &middot; Oct 2026</span>
-        <strong>Intrinsic Gestational Timing Governs Human Cerebellar Development After Preterm Birth.</strong>
-        <span class="text-muted">Sanidas, G., &hellip;, <span class="author-highlight">Vidva, R.</span>, &hellip;, Kratimenos, P. <em>Science</em>.</span>
-        <a href="https://doi.org/10.1126/science.aeb9095" target="_blank" rel="noopener" class="ms-1" aria-label="View publication"><i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>
-      </div>
-      <div class="recent-pub">
-        <span class="badge badge-publication">Paper &middot; Oct 2026</span>
-        <strong>Prematurity Insults Remodel Cerebellar Development and Behaviour.</strong>
-        <span class="text-muted">Sanidas, G., &hellip;, <span class="author-highlight">Vidva, R.</span>, &hellip;, Kratimenos, P. <em>Brain</em>.</span>
-        <a href="https://doi.org/10.1093/brain/awag363" target="_blank" rel="noopener" class="ms-1" aria-label="View publication"><i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>
-      </div>
-      <div class="recent-pub">
-        <span class="badge badge-publication">Article &middot; Sep 2026</span>
-        <strong>Over-representation analysis: what the numbers mean.</strong>
-        <span class="text-muted">A plain guide to gene-set enrichment tests, and how to run one in the browser.</span>
-        <a href="articles/gene-set-over-representation-analysis.html" class="ms-1">Read &rarr;</a>
-      </div>
-      <div class="latest-links mt-3">
-        <a href="articles.html">All articles</a>
-      </div>
-    </section>
   </main>
 <footer class="text-center py-4">
   <div class="container">

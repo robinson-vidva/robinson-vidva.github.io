@@ -38,8 +38,8 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous"></noscript>
-  <link rel="preload" href="fonts/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="style.css?v=44" rel="stylesheet">
+  <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="style.css?v=47" rel="stylesheet">
 
   <!-- Google tag (gtag.js), fetched after the page has finished loading -->
   <script>
@@ -90,10 +90,6 @@
         "name": "Robinson Vidva",
         "jobTitle": "Computational Biologist",
         "email": "hello@robinsonvidva.com",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Children's National Hospital"
-        },
         "knowsAbout": [
           "Computational biology",
           "Bioinformatics",
@@ -164,7 +160,7 @@
         "breadcrumb": {
           "@id": "https://robinsonvidva.com/projects.html#breadcrumb"
         },
-        "dateModified": "2026-12-01"
+        "dateModified": "2026-12-31"
       },
       {
         "@type": "BreadcrumbList",
@@ -212,25 +208,24 @@
   </div>
 </nav>
 <header class="bg-secondary text-white text-center py-5">
-  <div class="container">
-    <h1 class="display-4">Projects</h1>
-    <p class="lead">Projects and what they produced, newest first</p>
+  <div class="container band-grid">
+    <div>
+      <h1 class="display-4">Projects</h1>
+      <p class="lead">Projects and what they produced, newest first</p>
+    </div>
+    <p class="band-note">Each project links to the papers, patents, and presentations it produced. For software ready to use, see <a href="tools.html">Tools</a>.</p>
   </div>
 </header>
 
 <main class="container my-4" id="main">
 
-  <section class="mb-4">
-    <p class="lead-text">Each project links to the papers, patents, and presentations it produced. For software ready to use, see <a href="tools.html">Tools</a>.</p>
-  </section>
-
   <section class="mb-5">
     <h2>Featured work</h2>
     <ul class="featured-list">
-      <li><strong>Preterm brain &amp; cerebellar development</strong>: current computational research at Children's National. <a href="https://doi.org/10.1101/2025.07.22.664624" target="_blank" rel="noopener">bioRxiv 2025 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
+      <li><strong>Preterm brain &amp; cerebellar development</strong>: computational research at Children's National Hospital (2025 to 2026). <a href="https://doi.org/10.1126/science.aeb9095" target="_blank" rel="noopener">Science 2026 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
       <li><strong>MyVivarium</strong>: first-author open-source lab-animal platform. <a href="https://doi.org/10.1016/j.csbj.2025.01.025" target="_blank" rel="noopener">CSBJ 2025 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
       <li><strong>BEAT AML drug-response prediction &amp; digital twins</strong>: predictions agreed with the laboratory result for 93 of 100 AML patients. <a href="https://doi.org/10.1016/j.leukres.2018.11.010" target="_blank" rel="noopener">Leukemia Research 2019 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
-      <li><strong>Defensin &amp; histatin innate-immune modeling</strong>: the two most-cited papers, with 86 of 158 Google Scholar citations (October 2026). <a href="https://doi.org/10.1038/srep01232" target="_blank" rel="noopener">DEFB103, Sci. Rep. 2013 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a> &middot; <a href="https://doi.org/10.1038/srep03904" target="_blank" rel="noopener">Histatin 5, Sci. Rep. 2014 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
+      <li><strong>Defensin &amp; histatin innate-immune modeling</strong>: the two most-cited papers, with 87 of 165 Google Scholar citations (December 2026). <a href="https://doi.org/10.1038/srep01232" target="_blank" rel="noopener">DEFB103, Sci. Rep. 2013 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a> &middot; <a href="https://doi.org/10.1038/srep03904" target="_blank" rel="noopener">Histatin 5, Sci. Rep. 2014 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
       <li><strong>Granted US and European cancer-therapeutics patents</strong>. <a href="https://patents.google.com/patent/US11478444B2/" target="_blank" rel="noopener">US 11,478,444 B2 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a> &middot; <a href="https://patents.google.com/patent/EP3861992B1/en" target="_blank" rel="noopener">EP 3,861,992 B1 <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a></li>
     </ul>
   </section>
@@ -240,9 +235,9 @@
     <div class="timeline-section">
 
       <div class="timeline-item">
-        <span class="project-period">2025 &ndash; Present &middot; Children's National Hospital (<a href="https://research.childrensnational.org/labs/kratimenos" target="_blank" rel="noopener">Kratimenos Lab <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>) &middot; Research Technician (Bioinformatics)</span>
+        <span class="project-period">2025 &ndash; 2026 &middot; Children's National Hospital (<a href="https://research.childrensnational.org/labs/kratimenos" target="_blank" rel="noopener">Kratimenos Lab <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i></a>) &middot; Research Technician (Bioinformatics)</span>
         <h3>Preterm brain &amp; cerebellar development</h3>
-        <p>Bioinformatics and statistical analysis for the lab's research on how preterm birth, necrotizing enterocolitis (NEC), and SIDS affect the developing brain. Curates and quality-controls de-identified clinical datasets (EHR, imaging, laboratory, metabolomic, and transcriptomic data) for two preterm-infant studies, cerebellar development after preterm birth (176 infants) and NEC and brain injury (181 infants), and relates clinical exposures to brain development across more than 1,000 serial cranial ultrasound scans using linear, mixed-effects, segmented, logistic, and modified Poisson models. Builds reproducible RNA-seq pipelines for mouse and human cerebellar studies (differential expression, pathway, and GO enrichment). Quantifies rodent behavior with DeepLabCut and B-SOiD in a mouse model of prematurity insults (maternal immune activation and neonatal hypoxia) and its early-rehabilitation extension, and develops statistical and machine-learning models on Erasmus Ladder motor-coordination data from 160 preterm mice. Supports an astrocytoma immunotherapy project in another laboratory in the center with RNA-seq analysis. Figures, tables, sequencing-data repository submissions, and manuscript support for the resulting papers are part of the work.</p>
+        <p>Bioinformatics and statistical analysis for the lab's research on how preterm birth, necrotizing enterocolitis (NEC), and SIDS affect the developing brain. Curated and quality-controlled de-identified clinical datasets (EHR, imaging, laboratory, metabolomic, and transcriptomic data) for two preterm-infant studies, cerebellar development after preterm birth (176 infants) and NEC and brain injury (181 infants), and related clinical exposures to brain development across more than 1,000 serial cranial ultrasound scans using linear, mixed-effects, segmented, logistic, and modified Poisson models. Built reproducible RNA-seq pipelines for mouse and human cerebellar studies (differential expression, pathway, and GO enrichment). Quantified rodent behavior with DeepLabCut and B-SOiD in a mouse model of prematurity insults (maternal immune activation and neonatal hypoxia) and its early-rehabilitation extension, and developed statistical and machine-learning models on Erasmus Ladder motor-coordination data from 160 preterm mice. Supported an astrocytoma immunotherapy project in another laboratory in the center with RNA-seq analysis. Figures, tables, sequencing-data repository submissions, and manuscript support for the resulting papers were part of the work.</p>
         <div class="project-tags">
           <span class="focus-chip">Neurodevelopment</span><span class="focus-chip">Clinical data</span><span class="focus-chip">RNA-seq</span><span class="focus-chip">Behavior analysis</span><span class="focus-chip">Machine learning</span>
         </div>

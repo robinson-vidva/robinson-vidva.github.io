@@ -9,10 +9,6 @@
     "name": "Robinson Vidva",
     "jobTitle": "Computational Biologist",
     "email": "hello@robinsonvidva.com",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Children's National Hospital"
-    },
     "knowsAbout": [
       "Computational biology",
       "Bioinformatics",

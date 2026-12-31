@@ -8,6 +8,8 @@
 > PDF (Quartz producer). `make_docs.py --publish` in the Career Hub copies both public PDFs here, bumps the `?v=`
 > cache-busters in `cv.html`, commits and pushes. The earlier `build_cv.py` builder (2026-09-12) and the
 > `cv_source.html` + `build.js` pipeline below are retained for reference only.
+> **2026-12-31:** the published PDFs now come from the December documents (`CV (US academic).docx` and
+> `Resume (remote).docx`), de-identified the same way; the public copies carry no current location (header line and current role).
 
 This folder holds the source that generates `documents/Robinson_Vidva_CV.pdf`.
 
